@@ -1,0 +1,53 @@
+
+project:
+  name: bda_stability_aware_arm
+  environment: local_wsl2
+  project_root: /home/humaira/projects/bda_stability_aware_arm
+
+operating_system:
+  windows: "Windows 11"
+  linux: "Ubuntu 24.04.2 LTS"
+  wsl_version: 2
+
+runtime:
+  python: "3.12.3"
+  java: "17.0.21.0.3"
+  pyspark: "4.3.0"
+  numpy: "2.2.6"
+  py4j: "0.10.9.9"
+
+python_environment:
+  virtual_environment: ".venv"
+  requirements_file: "requirements.lock"
+
+spark:
+  master: "local[2]"
+  driver_memory: "2g"
+  shuffle_partitions: 4
+
+hardware:
+  processor: "Intel Core i5-1235U"
+  physical_ram_gb: 7.73
+  wsl_visible_memory_gib: 5.8
+  wsl_processors: 4
+
+dataset:
+  source: "Thailand TRAMS Road Accident Data"
+  years: [2019, 2020, 2021, 2022, 2023, 2024]
+  raw_directory: "data/raw/trams_2019_2024"
+  files: 6
+  copying_verified: true
+
+verification:
+  hello_pyspark: passed
+  dataframe: passed
+  parquet_write_read: passed
+  fpgrowth_itemsets: passed
+  fpgrowth_association_rules: passed
+  pip_check: passed
+
+notes:
+  - "Spark settings are initial values for an 8 GB laptop."
+  - "Smoke tests used artificial sample data."
+  - "Paper reproduction and extension experiments have not started."
+  - "Source CSV schemas and record counts are not yet validated."

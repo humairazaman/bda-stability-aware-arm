@@ -1,0 +1,35 @@
+
+# Python virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw datasets
+data/raw/
+data/canonical/
+data/categorical/
+data/transactions/
+data/paper_balanced/
+
+# Research-generated artifacts
+artifacts/
+results/
+visualizations/
+logs/
+checkpoints/
+
+# Spark temporary files
+spark-warehouse/
+metastore_db/
+derby.log/
+.sparkStaging/
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/*.log
+
+# Temporary files
+*.tmp
+*.bak
