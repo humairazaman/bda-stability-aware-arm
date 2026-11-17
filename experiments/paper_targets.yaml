@@ -1,0 +1,58 @@
+{
+  "target_set_id": "kuptabut-songleknok-2025-paper-tables-v1",
+  "source": "Association Rule Mining of Road Traffic Accidents in Thailand, Table I, p. 3",
+  "verification": "Visually verified in BDA-STEP-05; Table I header reports individuals affected.",
+  "table_i_individual_targets": {
+    "NAKHON_RATCHASIMA": {"fatalities": 549, "serious_injuries": 312, "minor_injuries": 4604, "total": 5465},
+    "CHONBURI": {"fatalities": 292, "serious_injuries": 266, "minor_injuries": 6344, "total": 6902},
+    "BANGKOK": {"fatalities": 208, "serious_injuries": 255, "minor_injuries": 11207, "total": 11670}
+  },
+  "table_iii_post_smote_tomek_targets": {
+    "source": "Association Rule Mining of Road Traffic Accidents in Thailand, Table III, p. 4 (PDF page 4; printed page reference 28616)",
+    "unit": "records after paper-reported SMOTE-Tomek preprocessing; exact record-generating unit is unresolved",
+    "NAKHON_RATCHASIMA": {"FATAL": 4582, "MAJOR": 4585, "MINOR": 4569, "total": 13736},
+    "CHONBURI": {"FATAL": 6334, "MAJOR": 6336, "MINOR": 6330, "total": 19000},
+    "BANGKOK": {"FATAL": 11194, "MAJOR": 11195, "MINOR": 11184, "total": 33573}
+  },
+  "table_iv_chonburi_fatal_attribute_counts": {
+    "source": "Association Rule Mining of Road Traffic Accidents in Thailand, Table IV, p. 5 (28617)",
+    "unit_note": "Caption says attributes; III.A describes distinct LHS attribute combinations. Counting unit unresolved. This table is not Figure 4 rule count.",
+    "support_confidence": {
+      "0.01": {"0.4": 18, "0.5": 10, "0.6": 10, "0.7": 10},
+      "0.02": {"0.4": 9, "0.5": 8, "0.6": 8, "0.7": 7},
+      "0.03": {"0.4": 7, "0.5": 7, "0.6": 7, "0.7": 6},
+      "0.04": {"0.4": 6, "0.5": 5, "0.6": 5, "0.7": 5}
+    }
+  },
+  "table_iii_b_raw_pruned_results_targets": [
+    {"province": "CHONBURI", "severity": "FATAL", "raw": 460, "pruned_results": 302},
+    {"province": "CHONBURI", "severity": "MAJOR", "raw": 470, "pruned_results": 248},
+    {"province": "CHONBURI", "severity": "MINOR", "raw": 4684, "pruned_results": 3481},
+    {"province": "BANGKOK", "severity": "FATAL", "raw": 322, "pruned_results": 246},
+    {"province": "BANGKOK", "severity": "MAJOR", "raw": 543, "pruned_results": 341},
+    {"province": "BANGKOK", "severity": "MINOR", "raw": 5288, "pruned_results": 4472},
+    {"province": "NAKHON_RATCHASIMA", "severity": "FATAL", "raw": 987, "pruned_results": 688},
+    {"province": "NAKHON_RATCHASIMA", "severity": "MAJOR", "raw": 258, "pruned_results": 141},
+    {"province": "NAKHON_RATCHASIMA", "severity": "MINOR", "raw": 3485, "pruned_results": 2612}
+  ],
+  "published_pruned_aggregate_conflicts": {
+    "results_cells_sum": 12531,
+    "conclusion_bangkok_major_342_sum": 12532,
+    "guide_unsupported_aggregate": 12030,
+    "source": "Results III.B pp. 6–7; Conclusion IV p. 8; conflicting Master Guide aggregate"
+  },
+  "figure4_chonburi_fatal_rule_counts": {
+    "source": "Figure 4, p. 6 (28618); exact plotted labels visually verified in BDA-STEP-05",
+    "support_confidence": {
+      "0.01": {"0.4": 460, "0.5": 279, "0.6": 205, "0.7": 73},
+      "0.02": {"0.4": 189, "0.5": 146, "0.6": 109, "0.7": 33},
+      "0.03": {"0.4": 82, "0.5": 53, "0.6": 42, "0.7": 6},
+      "0.04": {"0.4": 70, "0.5": 41, "0.6": 30, "0.7": 3}
+    }
+  },
+  "derived_selected_total": 24037,
+  "paper_reported_national_records": 129033,
+  "paper_reported_encoded_dimensions": 132,
+  "comparison_policy": "Preserve source table values and units. Compare actual individuals only when source fields and coverage support that unit; never equate source-record counts with Table I persons or tune filters to target totals.",
+  "unresolved": ["historical source snapshot", "2019 serious/minor injury fields absent locally", "event-versus-person unit for severity coding", "2023 repeated ACC_CODE semantics", "Table III class totals are not perfectly equal despite reported balancing", "Table IV counting unit", "Figure 4 plotted rule-family stage", "paper-rule category crosswalk", "U17 aggregate and 341/342 conflicts"]
+}

@@ -1,0 +1,27 @@
+{
+  "config_id": "balanced-categorical-sensitivity-v1",
+  "claim_level": "independent_sensitivity_not_author_smote",
+  "source_population": "two_explicit_variants",
+  "balancing_method": "imblearn.over_sampling.RandomOverSampler",
+  "sampling_strategy": "auto",
+  "random_state": 42,
+  "preserve_duplicate_source_rows": true,
+  "severity_in_X": false,
+  "severity_encoding": "separate_y_and_exactly_one_transaction_item",
+  "factor_validity": "exactly_one_active_category_when_source_factor_present; zero when source factor is missing and missingness is permitted",
+  "populations": {
+    "FROZEN_GATE_BASELINE": "The 10,656 STEP-11 eligible source records; no preprocessing gate is changed.",
+    "UNAMBIGUOUS_MDY_RECOVERY": "FROZEN_GATE_BASELINE plus source records whose month field is invalid under D/M/YYYY but valid and unique under M/D/YYYY; ambiguous dates are not reinterpreted."
+  },
+  "min_support": "0.01",
+  "support_grid": ["0.01", "0.02", "0.03", "0.04"],
+  "confidence_grid": ["0.4", "0.5", "0.6", "0.7"],
+  "rule_families": ["compound_rhs", "severity_only_rhs"],
+  "grid_sensitivities": ["primary_compound_f09", "V6_strict_thresholds", "V7_severity_only_rhs", "V8_no_lift_filter", "V9_strict_lift_pruning"],
+  "lift_filter": "strictly greater than 1 before F09 pruning in the mainline",
+  "pruning_policy": "F09 from the frozen paper-reconstruction-v1 protocol",
+  "full_itemset_search": true,
+  "max_itemset_length": null,
+  "resource_policy": "one province at a time; require >=3 GiB WSL MemAvailable before each province; stop before starting another heavy stage if Python RSS reaches 2 GiB or WSL MemAvailable falls below 1 GiB",
+  "smotenc": "not executed; one-hot dummy features do not provide an evidenced native categorical representation, and no output validation policy is frozen"
+}

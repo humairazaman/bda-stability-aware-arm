@@ -1,0 +1,47 @@
+{
+  "mapping_id": "paper-independent-identity-categories-v1",
+  "mapping_version": 1,
+  "claim_level": "independent_reconstruction",
+  "source_id": "c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45",
+  "canonical_schema_id": "trams-canonical-preserve-v1",
+  "regions": {
+    "กรุงเทพมหานคร": "BANGKOK",
+    "ชลบุรี": "CHONBURI",
+    "นครราชสีมา": "NAKHON_RATCHASIMA"
+  },
+  "factors": {
+    "time": {"source_columns_by_year": {"2019": "เวลา", "2020": "เวลา", "2021": "เวลา", "2022": "เวลา", "2023": "เวลา", "2024": "เวลา"}, "mapping": "paper_table_ii_time_bins", "unresolved": "Exact author time encoding, calendar, and seconds treatment are unavailable; independently apply the frozen minute-bin policy to validated formats."},
+    "road": {"source_columns_by_year": {"2019": null, "2020": "สายทางหน่วยงาน", "2021": "สายทางหน่วยงาน", "2022": "สายทางหน่วยงาน", "2023": "สายทางหน่วยงาน", "2024": "สายทางหน่วยงาน"}, "mapping": "observed_official_road_type_labels", "values": {"ทางหลวง": "ROAD_HIG", "ทางหลวงชนบท": "ROAD_RUR", "การทางพิเศษ": "ROAD_EXP"}, "unmapped_policy": "identity_preserve", "unresolved": "No 2019 road-agency field; paper membership and year coverage remain unverified."},
+    "month": {"source_columns_by_year": {"2019": "วันที่เกิดเหตุ", "2020": "วันที่เกิดเหตุ", "2021": "วันที่เกิดเหตุ", "2022": "วันที่เกิดเหตุ", "2023": "วันที่เกิดเหตุ", "2024": "วันที่เกิดเหตุ"}, "mapping": "calendar_month_from_validated_source_date", "unresolved": "Source snapshot calendar convention and author month extraction remain unknown; only strict supported source date encodings are parsed."},
+    "vehicle": {"source_columns_by_year": {"2019": null, "2020": "รถคันที่1", "2021": "รถคันที่1", "2022": "รถคันที่1", "2023": "รถคันที่1", "2024": "รถคันที่1"}, "mapping": "identity_preserve_first_vehicle", "unmapped_policy": "identity_preserve", "unresolved": "This is a first-vehicle descriptor, not a complete involved-vehicle set; the 2019 spacing variant is not mapped."},
+    "location": {"source_columns_by_year": {"2019": "บริเวณที่เกิดเหตุ/ลักษณะทาง", "2020": "บริเวณที่เกิดเหตุ", "2021": "บริเวณที่เกิดเหตุ", "2022": "บริเวณที่เกิดเหตุ", "2023": "บริเวณที่เกิดเหตุ", "2024": "บริเวณที่เกิดเหตุ"}, "mapping": "identity_preserve_raw_category", "unmapped_policy": "identity_preserve", "unresolved": "Author 63-to-25 membership map unavailable; no grouping is claimed."},
+    "collision": {"source_columns_by_year": {"2019": "ลักษณะการเกิดอุบัติเหตุ", "2020": "ลักษณะการเกิดเหตุ", "2021": "ลักษณะการเกิดเหตุ", "2022": "ลักษณะการเกิดเหตุ", "2023": "ลักษณะการเกิดเหตุ", "2024": "ลักษณะการเกิดเหตุ"}, "mapping": "identity_preserve_raw_category", "unmapped_policy": "identity_preserve", "unresolved": "Author 92-to-30 membership map unavailable; no grouping is claimed."},
+    "cause": {"source_columns_by_year": {"2019": "มูลเหตุสันนิษฐาน", "2020": "มูลเหตุสันนิษฐาน", "2021": "มูลเหตุสันนิษฐาน", "2022": "มูลเหตุสันนิษฐาน", "2023": "มูลเหตุสันนิษฐาน", "2024": "มูลเหตุสันนิษฐาน"}, "mapping": "identity_preserve_raw_category", "unmapped_policy": "identity_preserve", "unresolved": "Author category groupings and list/multi-cause semantics are unavailable."},
+    "weather": {"source_columns_by_year": {"2019": "สภาพอากาศ", "2020": "สภาพอากาศ", "2021": "สภาพอากาศ", "2022": "สภาพอากาศ", "2023": "สภาพอากาศ", "2024": "สภาพอากาศ"}, "mapping": "literal_supported_weather_categories_with_identity_fallback", "values": {"แจ่มใส": "WEATHER_CLE", "ฝนตก": "WEATHER_RAI", "มืดครึ้ม": "WEATHER_CLO", "อื่นๆ": "WEATHER_OTH"}, "unmapped_policy": "identity_preserve", "unresolved": "The source fog/smoke/dust composite is not forced into paper FOG; author NULL/other column policy remains unknown."}
+  },
+  "severity": {
+    "policy_id": "complete-count-event-priority-v1",
+    "claim_level": "independent_reconstruction",
+    "required_fields": ["fatality_count_source", "serious_injury_count_source", "minor_injury_count_source"],
+    "priority": ["FATAL if fatalities >= 1", "MAJOR if fatalities == 0 and serious injuries >= 1", "MINOR otherwise when all three counts are valid"],
+    "count_parser": "strict nonnegative base-10 integer string; no trimming or zero imputation",
+    "mixed_outcome": "Count and flag mixed nonzero outcome dimensions; priority label does not replace source person counts.",
+    "missing_policy": "Null/empty, absent 2019 injury fields, malformed, negative, or fractional values leave event severity unclassified.",
+    "unit": "One source record; paper Table I reports individuals affected, so the two measures are separately tabulated and not equated."
+  },
+  "time_bins": [
+    {"token": "TIME_T1", "start_minute": 0, "end_minute": 180},
+    {"token": "TIME_T2", "start_minute": 181, "end_minute": 360},
+    {"token": "TIME_T3", "start_minute": 361, "end_minute": 540},
+    {"token": "TIME_T4", "start_minute": 541, "end_minute": 720},
+    {"token": "TIME_T5", "start_minute": 721, "end_minute": 900},
+    {"token": "TIME_T6", "start_minute": 901, "end_minute": 1080},
+    {"token": "TIME_T7", "start_minute": 1081, "end_minute": 1260},
+    {"token": "TIME_T8", "start_minute": 1261, "end_minute": 1440}
+  ],
+  "time_numeric_encoding": "Excel day fraction: round to nearest minute only when within 0.001 minute; otherwise mark invalid. This handles finite decimal serialization of exact minute values and is an independent parser decision.",
+  "date_encodings": ["D/M/YYYY", "YYYY-MM-DD", "Excel serial date using 1899-12-30 origin"],
+  "missing_policy": "Preserve selected source records. Empty factors remain null with explicit per-factor missing masks; malformed nonempty temporal values are quarantined from transaction views and listed in validation outputs.",
+  "token_policy": "Feature-prefixed stable SHA-256 token for exact raw identity categories; direct mappings retain explicit fixed tokens. Severity is excluded from sampler X and appears once as an item-array class token.",
+  "not_author_recovered": ["Complete location and collision group memberships", "All vehicle/cause mappings", "2019 road-type field", "author exact severity/unit semantics", "source snapshot equivalence", "SMOTE categorical synthetic-row handling"]
+}

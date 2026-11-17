@@ -1,0 +1,41 @@
+{
+  "config_id": "paper-reconstruction-v1-bda-step12",
+  "protocol_id": "paper-reconstruction-v1",
+  "claim_level": "independent_reconstruction",
+  "source_id": "c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45",
+  "target_set": "experiments/paper_targets.yaml",
+  "category_mapping_id": "paper-independent-identity-categories-v1",
+  "provinces": ["BANGKOK", "CHONBURI", "NAKHON_RATCHASIMA"],
+  "population_unit": "source_record_candidate; 2023 event-ID collisions unresolved",
+  "severity_policy_id": "complete-count-event-priority-v1",
+  "predictor_factors": ["time", "road", "month", "vehicle", "location", "collision", "cause", "weather"],
+  "severity_in_sampler_X": false,
+  "severity_item_in_transactions": true,
+  "support_grid": [0.01, 0.02, 0.03, 0.04],
+  "confidence_grid": [0.4, 0.5, 0.6, 0.7],
+  "threshold_comparison": "inclusive_exact_count_postfilter",
+  "smote_tomek": {
+    "planned_only": false,
+    "candidate_versions": {"imbalanced_learn": "0.14.0", "scikit_learn": "1.6.1"},
+    "sampling_strategy": "auto",
+    "random_state": 42,
+    "k_neighbors": 5,
+    "tomek_sampling_strategy": "all",
+    "input_dtype": "float64",
+    "execution_status": "AUTHORIZED_DIAGNOSTIC",
+    "release_gate": "DIAGNOSTIC_ONLY unless complete retained population passes exact binary and factor-validity checks; do not coerce, drop, round, or cast invalid rows."
+  },
+  "apriori": {
+    "planned_only": false,
+    "candidate_library": "mlxtend 0.23.4",
+    "max_len": null,
+    "low_memory": true,
+    "minimum_support_for_step12": 0.01,
+    "comparison": "inclusive_exact_count",
+    "execution_status": "AUTHORIZED_ON_ORIGINAL_UNRESAMPLED_VALID_TRANSACTIONS_IF_SMOTE_OUTPUT_INVALID",
+    "release_gate": "Never accept the SMOTE diagnostic unless its full output passes binary and categorical validity; otherwise use only the separately labeled original-unresampled population."
+  },
+  "association_rule_generation": {"execution_status": "AUTHORIZED_ON_STEP12_APRIORI_OUTPUT", "confidence_for_step12": 0.4, "primary_rhs": "exactly one severity item; compound RHS predictor items permitted", "sensitivity_rhs": "severity-only consequent", "lift_filter": "strictly greater than 1 before pruning per frozen protocol", "pruning": "deferred to BDA-STEP-13"},
+  "execution_matrix": {"planned_combinations": 48, "support_values_run_in_step12": [0.01], "confidence_values_run_in_step12": [0.4], "full_grid_deferred_to": "BDA-STEP-13"},
+  "population_labels": {"resampled": "SMOTE_TOMEK_DIAGNOSTIC_ONLY_UNLESS_VALIDATED", "baseline": "ORIGINAL_UNRESAMPLED_INDEPENDENT_RECONSTRUCTION"}
+}

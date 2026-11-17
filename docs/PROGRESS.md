@@ -1,11 +1,13 @@
 # BDA Stability-Aware ARM — Progress Tracker
 
-Last updated: 16 November 2026, BDA-STEP-09 / S15 (CSV source profiling).
+Last updated: 17 November 2026, BDA-STEP-15 (final independent reconstruction report and artifact audit; author-exact reproduction blocked).
 Initial setup date: 11 November 2026.
 
 ## Current stage and evidence policy
 
-Environment setup is reported complete, with runtime/package inventory independently checked in BDA-STEP-01. Repository setup and six source-file names/sizes are verified. No original-paper reproduction or stability-aware extension experiments have started. S01 has a twenty-component requirement matrix, published-target ledger and issue register. STEP-05 visually inspected the local PDF and verified V01; S01 is VERIFIED for the bounded methodology-specification task. STEP-06 completes S02 evidence investigation/classification; unknown author parameters remain explicitly unresolved, with controlled reconstruction proposals and stage-specific gates. STEP-07 now freezes explicitly labeled independent settings in IMPLEMENTATION_PROTOCOL.md; none has been implemented or executed. Author-evidence gaps remain unresolved.
+All authorized operational work through BDA-STEP-15 is complete within its recorded scope. The final independent reconstruction report audits the 149,906-row source profile, 23,862 exact-province records, 10,656-row frozen mining population, 240/240 unresampled grid cells, and 480/480 ROS sensitivity cells. The invalid categorical SMOTE-Tomek diagnostic remains unmined. Author-exact reproduction remains blocked by unresolved U01–U19 evidence and target inconsistencies. Master Guide S32 and the Spark stability-aware extension have not started.
+
+The following paragraph is a preserved **historical STEP-12 status snapshot**, superseded by the later STEP-13–15 entries below: Environment setup and STEP-11 preprocessing remain complete within their recorded scopes. BDA-STEP-12 implemented S26–S28: the 10,656 eligible source-record transactions were audited; per-province SMOTE-Tomek diagnostics failed categorical validity and were not mined; complete Apriori/CAR analyses ran on the separately labeled original unresampled independent-reconstruction population. Exact paper equivalence remains blocked. Pruning and the full support/confidence grid have not started; the Spark stability-aware extension has not started. S01, V01, S02 and the STEP-07 protocol freeze retain their bounded statuses. Author-evidence gaps remain unresolved.
 
 VERIFIED means supporting evidence exists for the stated scope. A historical success report is not a newly executed test. Operational BDA-STEP-XX records describe audits, configuration, and implementation activity; Master Guide S01–S44 retain their original scientific/engineering meanings. Completing BDA-STEP-01 does not complete S01.
 
@@ -20,13 +22,20 @@ VERIFIED means supporting evidence exists for the stated scope. A historical suc
 | BDA-STEP-05 / V01 | VERIFIED: all local PDF pages viewed; Tables I–VII, Figures 1–4 and equations inspected; scientific contradictions remain OPEN | [Visual verification record](implementation_logs/BDA-STEP-05_PDF_VISUAL_VERIFICATION.md) |
 | BDA-STEP-06 / S02 | COMPLETE / VERIFIED for bounded investigation and classification: 19 issues, evidence ledger, proposed reconstruction package and ten implementation gates | [Methodology blockers record](implementation_logs/BDA-STEP-06_METHODOLOGY_BLOCKERS.md) |
 | BDA-STEP-07 | VERIFIED for final preparation: independent protocol, resource/dependency gates, STEP-08–20 tickets and Luna handover; no implementation | [Implementation freeze record](implementation_logs/BDA-STEP-07_IMPLEMENTATION_FREEZE.md) |
+| BDA-STEP-08 / S13–S14 | VERIFIED: exact six-file inventory and current-byte SHA-256 manifest | [Source provenance record](implementation_logs/BDA-STEP-08_SOURCE_PROVENANCE.md) |
+| BDA-STEP-09 / S15 | VERIFIED: strict CSV encoding, counts, missingness, and schema profile | [CSV profiling record](implementation_logs/BDA-STEP-09_CSV_PROFILING.md) |
+| BDA-STEP-10 / S16 | VERIFIED for source-preserving canonicalization, row/count/hash validation, and bounded ID audit; event identity unresolved | [Canonical ingestion record](implementation_logs/BDA-STEP-10_CANONICAL_INGESTION.md) |
+| BDA-STEP-11 / S17–S25 | VERIFIED for bounded independent provincial/category/severity/transaction preprocessing and validation; paper-method equivalence BLOCKED | [Paper preprocessing record](implementation_logs/BDA-STEP-11_PAPER_PREPROCESSING.md) |
+| BDA-STEP-12 / S26–S28 | VERIFIED for input/exclusion audit, per-province SMOTE-Tomek diagnostic, and complete Apriori/CAR on the valid original unresampled baseline; synthetic mining BLOCKED by invalid fractional one-hot values; exact paper equivalence BLOCKED | [SMOTE-Tomek, Apriori and CAR record](implementation_logs/BDA-STEP-12_SMOTE_APRIORI_CARS.md) |
+| BDA-STEP-13 / S29–S31 | VERIFIED for independent F09 pruning, complete 240-cell unresampled threshold grid, comparisons and indexed outputs; author-exact reproduction BLOCKED | [Rule pruning and threshold grid](implementation_logs/BDA-STEP-13_RULE_PRUNING_GRID.md) |
+| BDA-STEP-14 / S26–S31 sensitivity crosswalk | VERIFIED for SMOTE validity audit, 8,928-row M/D recovery sensitivity, two valid ROS branches, complete 480-cell grid and 271 indexed outputs; S32 NOT COMPLETED | [Balanced sensitivity record](implementation_logs/BDA-STEP-14_BALANCED_MINING_SENSITIVITY.md) |
+| BDA-STEP-15 | VERIFIED for final report, comparison tables, figures and revalidation of STEP-11–14 manifests; author-exact reproduction BLOCKED | [Final reproduction record](implementation_logs/BDA-STEP-15_FINAL_REPRODUCTION.md) |
 
-Last completed operational step: BDA-STEP-09 / S15. V01 remains VERIFIED. The six manifest-verified source CSVs were parsed strictly and profiled; no scientific mining experiment has started. Next: BDA-STEP-10 / S16 canonical schema and event identity, requiring its own authorization.
+The paragraph below is retained as a historical STEP-12 checkpoint; it was superseded by the later entries above: Last completed operational step: BDA-STEP-12 / S26–S28, VERIFIED for its bounded audit, sampler diagnostic and complete independent baseline mining. Synthetic rows remain DIAGNOSTIC_ONLY and were not mined. Exact paper reproduction remains BLOCKED by source-snapshot, grouping, event/severity, 132-feature-vocabulary and other author-method uncertainties. Pruning and the full threshold grid remain pending STEP-13; the Spark stability-aware extension has not started.
 
-| BDA-STEP-08 | VERIFIED for six-file inventory and current-byte SHA-256 manifest; historical source identity remains unknown | [Source provenance record](implementation_logs/BDA-STEP-08_SOURCE_PROVENANCE.md) |
-| BDA-STEP-09 / S15 | VERIFIED for strict UTF-8/CSV parsing, six logical record counts, missingness counts and cross-year schema comparison; paper snapshot identity and field semantics remain unresolved | [CSV profiling record](implementation_logs/BDA-STEP-09_CSV_PROFILING.md) |
+**Current verified checkpoint:** BDA-STEP-15 is complete for reporting. The unresampled grid is 240/240 complete and the STEP-14 ROS grid is 480/480 complete. These are independent reconstructions; author-exact reproduction is not achieved. S32 and the Spark stability-aware extension have not started.
 
-## Verified repository state
+## Historical repository snapshot recorded during STEP-03
 
 Historical STEP-03 findings, with branch/HEAD/status inspected again in STEP-06:
 
@@ -40,6 +49,13 @@ Historical STEP-03 findings, with branch/HEAD/status inspected again in STEP-06:
 - No research scripts are present in the inspected project inventory; results/ was empty at reconciliation.
 - Live remote HEAD/master remains unverified: STEP-01 queries failed due to DNS and then unavailable HTTPS credentials. A cached origin/master match is not proof of current server state.
 - No commit, push, branch switch, or remote change was performed in these operational steps.
+
+## Current repository state at BDA-STEP-15
+
+- Branch: `master`; HEAD: `d61fabada4ff317eb76b9ece2530fa25fbc842f5`.
+- The worktree contained pre-existing changes through STEP-14 before STEP-15 began. STEP-15 preserved them and added the report generator, tests, final report artifacts, and documentation listed in the STEP-15 log.
+- `origin/master` appeared as the local tracking reference in `git status`; no fetch was performed, so this does not establish the live GitHub state.
+- No commit, push, branch switch, or remote edit was performed.
 
 ## Environment setup and inventory
 
@@ -63,7 +79,7 @@ Configuration: configs/environment.yaml. Dependency snapshot: requirements.lock.
 Initial requirements.lock SHA-256, computed in STEP-01 and confirmed in STEP-03:
 `599f283d0a0d1dfe250faba45e74138acce036fb9f92761dd6c1f66cab3b122f`.
 
-The lock currently pins numpy, py4j, and pyspark only; it is not a complete reproduction dependency environment. Any future dependency installation or upgrade requires a demonstrated need and approval.
+The original lock pinned numpy, py4j, and pyspark only. BDA-STEP-12 added exact approved pins for imbalanced-learn 0.14.0, scikit-learn 1.6.1, scipy 1.15.2, mlxtend 0.23.4, pandas 2.2.3, matplotlib 3.10.1 and their resolved transitive dependencies; the complete current set is in requirements.lock. The existing .venv was updated only after compatibility review and approval; `pip check` passed. PyArrow was not installed because Spark's non-Arrow fallback successfully read the small per-province view.
 
 STEP-01 disk readings were approximately 950 GB available on / and 31 GB on /mnt/c. They are historical readings; host free space and virtual disk capacity must be assessed before large runs.
 
@@ -122,8 +138,9 @@ Master guide Markdown and DOCX both state Version 1.0, prepared 11 November 2026
 | S13 | Six files present; full acquisition/provenance requirements incomplete |
 | S14 | VERIFIED for current-byte SHA-256 manifest (STEP-08); historical author snapshot remains unknown |
 | S15 | VERIFIED for strict CSV encoding, record counts and observed schema profile (STEP-09) |
-| S16–S17 | Canonical event identity/schema and province/Table I reconciliation pending |
-| S18–S31 | Shared preprocessing, valid transactions, paper protocol, SMOTE/Apriori/CAR/pruning and reproduction comparisons pending |
+| S16–S25 | VERIFIED within bounded implementation scopes: canonical preservation, province/category/severity processing, independent encoding and validated transaction views; exact paper equivalence remains blocked |
+| S26–S28 | VERIFIED for independent diagnostic/baseline scope in STEP-12; SMOTE output invalid for categorical mining; baseline Apriori/CAR complete |
+| S29–S31 | Pruning, full threshold-grid and published-rule numerical comparison pending STEP-13; no author-exact reproduction claim |
 | S32–S44 | Novelty review, extension protocol/implementation, holdout evaluation, comparisons and final handoff pending |
 
 S01 specification, V01 local visual inspection and S02 classification are complete within their stated scopes. BDA-STEP-07 froze the preparation protocol. BDA-STEP-08 completed S14 current-byte provenance, and BDA-STEP-09 completed S15 profiling. The guide nominally lists S03 after S02; existing setup evidence was reconciled instead of reinstalling it.
@@ -156,7 +173,7 @@ These findings qualify earlier historical guide-derived summaries. All table val
 
 Historical STEP-05 recommendation was S02 investigation; STEP-06 now completes it. STEP-05 did not search author supplements. STEP-06 did search official metadata, publisher/author pages and library documentation, without recovering a complete author protocol. Neither step contacted authors, created raw manifests, parsed CSVs, implemented algorithms or ran experiments. U19 now has an explicitly proposed joint-occurrence interpretation, not a recovered author-code resolution.
 
-Current-file source fingerprinting (S14) and strict profiling (S15) are complete for the existing six files. No original-paper rule-mining or stability-aware extension experiments have started.
+Current-file source fingerprinting (S14), strict profiling (S15), canonical preservation (S16), and bounded independent preprocessing (S17–S25) are complete for the existing six files. No original-paper resampling/rule-mining or stability-aware extension experiments have started.
 
 ## BDA-STEP-03 reconciliation record
 
@@ -198,7 +215,7 @@ Historical STEP-06 next action was BDA-STEP-07 protocol freeze; this is now comp
 STEP-06 completion validation: all19 issue IDs and single-state assignments checked; documentation re-read; protected-file/raw-metadata comparison and `git diff --check` outcomes recorded in the STEP-06 log. No commit/push, branch change, package installation, raw modification or research code creation was performed. STEP-06 handed over to STEP-07; see the current implementation checkpoint below.
 
 
-## Final implementation freeze and current coding checkpoint
+## Final implementation freeze (historical snapshot)
 
 Protocol: [IMPLEMENTATION_PROTOCOL.md](IMPLEMENTATION_PROTOCOL.md), ID `paper-reconstruction-v1`. Decision history: [STEP-07 final decisions](DECISION_LOG.md#step-07--final-independent-protocol-decisions). Operational evidence: [STEP-07 log](implementation_logs/BDA-STEP-07_IMPLEMENTATION_FREEZE.md).
 
@@ -206,7 +223,7 @@ Final preparation is complete. Frozen independent choices cover source identity,
 
 The original paper path remains separate from the Spark extension. Shared ingestion/preprocessing is implemented once. New files are created only in their authorized ticket, following the Master Guide architecture. S22–S25 are not claimed computationally complete: STEP-15 will materialize/test their concrete configs, targets and artifact IDs under this frozen contract.
 
-The completed coding tickets are **BDA-STEP-08 / S13–S14** (source inventory and manifest) and **BDA-STEP-09 / S15** (strict CSV profile). The next dependency-ready ticket is BDA-STEP-10 / S16 canonical schema and event identity, subject to separate authorization and review of the observed schema differences.
+The completed coding tickets are **BDA-STEP-08 / S13–S14** (source inventory and manifest), **BDA-STEP-09 / S15** (strict CSV profile), and **BDA-STEP-10 / S16** (source-preserving canonical schema and event audit). S16 does not resolve historical dataset snapshot equivalence or the 2023 duplicate `ACC_CODE` interpretation.
 
 Ordered subsequent tickets: STEP-10 canonical schema; STEP-11 provincial/Table I audit; STEP-12 mappings; STEP-13 categorical/severity validation; STEP-14 vocabulary/representations; STEP-15 metrics/targets/config/input validation; STEP-16 SMOTE-Tomek diagnostic; STEP-17 Apriori; STEP-18 CARs; STEP-19 pruning; STEP-20 sequential grid/numerical assessment. Inputs, files, outputs, tests, documentation and blockers are defined per ticket in protocol section9. This backlog is not blanket execution authorization.
 
@@ -214,19 +231,118 @@ Later gates remain: observed schema/calendar/identity before canonical release; 
 
 Package candidates were reviewed online against primary release metadata/source; requirements.lock/configs/environment.yaml were not changed. Preserve Python3.12.3, Java17.0.21.0.3, PySpark4.3.0, NumPy2.2.6 and Py4J0.10.9.9. Candidate additions are runtime-unverified and require a constrained transitive lock review and approval at actual need; STEP-08/09 require no new packages.
 
-No raw data or research code was modified, no package installed and no experiment/commit/push/branch mutation occurred. Protocol freeze is VERIFIED as documentation, not empirical reproduction. Validation evidence is in the STEP-07 log. Handover is ready for Luna; stop pending STEP-08 authorization. No further general planning round is proposed.
+At the time of the STEP-07 freeze, no implementation had started; later authorized coding tickets are recorded below. The protocol freeze is VERIFIED as documentation, not empirical reproduction. No further general planning round is proposed.
 
 
 ## BDA-STEP-08 source provenance
 
 The generated, git-ignored [raw source manifest](../artifacts/manifests/raw_sources.json) fingerprints six expected annual CSVs. Deterministic source ID: `c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45`. SHA-256 values and byte sizes are in the [STEP-08 log](implementation_logs/BDA-STEP-08_SOURCE_PROVENANCE.md). URL and acquisition date fields remain `UNKNOWN`.
 
-Implementation: `src/bda_arm/shared/artifacts.py` streams files in 1 MiB chunks, validates exact directory contents/year mapping, detects source changes during/re-after hashing, validates the JSON contract and refuses a conflicting manifest overwrite. Six standard-library unittest cases passed. Repeated manifest generation produced the same source ID; independent `sha256sum` and manifest re-verification matched. CSV contents were not parsed or changed; no packages were installed. Manifest remains excluded by `.gitignore`.
+Implementation: `src/bda_arm/shared/artifacts.py` streams files in 1 MiB chunks, validates exact directory contents/year mapping, detects source changes during/re-after hashing, validates the JSON contract and refuses a conflicting manifest overwrite. Six standard-library unittest cases passed. Repeated manifest generation produced the same source ID; independent `sha256sum` and manifest re-verification matched. CSV contents were not parsed or changed in S14; no packages were installed. Manifest remains excluded by `.gitignore`.
 
-S13 expected-file inventory and S14 current-byte manifest are VERIFIED within scope. Historical source snapshot equivalence and occurrence-year coverage remain unknown. S15 is now VERIFIED for the observed encoding, logical records, missingness and exact header comparison; detailed evidence is in the STEP-09 log and versioned profile outputs. Next: BDA-STEP-10 / S16 canonical schema and event identity, after approval.
+S13 expected-file inventory and S14 current-byte manifest are VERIFIED within scope. Historical source snapshot equivalence and occurrence-year coverage remain unknown. S15 is VERIFIED for the observed encoding, logical records, missingness and exact header comparison; detailed evidence is in the STEP-09 log and versioned profile outputs. At that checkpoint the recommended next ticket was BDA-STEP-10 / S16, now completed below.
 
 ## BDA-STEP-09 / S15 CSV profiling
 
 The reusable strict streaming profiler is `src/bda_arm/shared/dataset_profile.py`; ten synthetic unit cases cover CSV parser edge cases. For source ID `c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45`, all six files strictly decoded as UTF-8 with BOM, used comma delimiters, and parsed without malformed-width rows or multiline quoted data records. Total logical data records: **149,906**, which is **20,873 above** the paper's 129,033 target; observed columns are 19 (2019) and 38 (2020–2024). Thirteen exact names are common to all years. This does not prove paper snapshot/population equivalence. See [DATA_DICTIONARY.md](DATA_DICTIONARY.md), [STEP-09 log](implementation_logs/BDA-STEP-09_CSV_PROFILING.md), and ignored outputs under `../results/dataset_profile/<source_id>/` for per-column counts and full schema details.
 
-No canonicalization, normalization, province filtering, source modification, package installation, or experiment was performed. The larger 2019 empty-field count and year-to-year field differences are retained for review. Source identity, types, dates, row units, missing-token semantics, event keys and severity remain unresolved. The approved next ticket is BDA-STEP-10 / S16; this update does not authorize it.
+No canonicalization, normalization, province filtering, source modification, package installation, or experiment was performed during S15. The larger 2019 empty-field count and year-to-year field differences were retained for S16 review. S16 later established only source-preserving mappings; date/type parsing, missing-token semantics, event identity, category grouping and severity remain unresolved.
+
+## BDA-STEP-10 / S16 canonical schema and event identity
+
+**Status: VERIFIED for source-preserving canonicalization, row accounting, Parquet read-back, source fingerprints, and the bounded event-ID audit. Event identity itself remains unresolved.** Implementation and evidence: [S16 log](implementation_logs/BDA-STEP-10_CANONICAL_INGESTION.md), [versioned schema](../configs/data_schema.yaml), and [updated data dictionary](DATA_DICTIONARY.md).
+
+Schema `trams-canonical-preserve-v1` maps only evidenced source fields and retains every original parsed header/value pair. All values remain text; no category grouping, date/numeric parsing, province filtering, severity coding, sampling, or deduplication occurred. A deterministic source-row provenance ID is added and is not represented as an event ID. The 2019 `รถคันที่ 1` versus 2020–2024 `รถคันที่1` vehicle-field mapping remains unresolved; the 2019 value is retained only in raw fields. The 2019 schema difference (19 columns; serious/minor injury and `ACC_CODE` absent) is preserved rather than coerced to the later 38-column source schema.
+
+| Year | Source columns | Rows read | Canonical rows | Rejected | All-fields-empty rows retained |
+|---:|---:|---:|---:|---:|---:|
+| 2019 | 19 | 40,246 | 40,246 | 0 | 21,052 |
+| 2020 | 38 | 21,239 | 21,239 | 0 | 0 |
+| 2021 | 38 | 20,062 | 20,062 | 0 | 0 |
+| 2022 | 38 | 20,566 | 20,566 | 0 | 0 |
+| 2023 | 38 | 23,841 | 23,841 | 0 | 0 |
+| 2024 | 38 | 23,952 | 23,952 | 0 | 0 |
+| **Total** | — | **149,906** | **149,906** | **0** | **21,052** |
+
+All 21,052 all-empty 2019 rows remain in the output with a structural quality flag. `ACC_CODE` is absent in 2019; IDs are nonempty and unique in 2020–2022 and 2024. In 2023, 23,841 rows have 22,139 distinct IDs: 1,641 repeated-ID groups and 1,702 excess rows; all groups contain distinct raw records. No cross-year repeated ID was observed. Neither ID repeats nor matching feature signatures authorize deduplication. Source identity is still limited to the current six-file manifest; the author dataset snapshot remains unverified.
+
+The canonical total is 20,873 above the paper's reported 129,033 national source records. No rows were removed to approach that figure; no equivalence to the paper's historical snapshot or population is claimed. This figure is not comparable to the paper's 24,037 selected provincial records.
+
+Artifact: `data/canonical/source-c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45__trams-canonical-preserve-v1-0dab0e1479f9-53fdad77/` (git-ignored). Manifest records Parquet part hashes, source/schema/code fingerprints, row counts, and runtime metadata. The PySpark Parquet read-back matched all six yearly counts and total. Existing Python test discovery: 27 tests passed; `git diff --check` passed. No dependency installation, commit, push, branch change, or raw CSV modification occurred.
+
+At the S16 checkpoint, the next recommended ticket was BDA-STEP-11 / S17 provincial subset and Table I audit. That ticket is now completed below; its evidence preserves the 2019 empty rows and 2023 duplicate-ID groups without deduplication.
+
+## BDA-STEP-11 / S17–S25 paper preprocessing
+
+**Status: VERIFIED for bounded implementation and structural validation; PAPER_METHOD_EQUIVALENCE_BLOCKED.** The run consumed the final S16 Parquet artifact and reverified all six raw-file hashes. Exact province selection retained 23,862 records across Bangkok (11,618), Chonburi (6,808), and Nakhon Ratchasima (5,436). Local source records are not the same unit as the paper's Table I individuals; no direct total-count reproduction claim is made. The paper reports 24,037 individuals across the three provinces.
+
+Independent complete-count priority classification labeled 20,632 selected records; 3,230 selected 2019 records remain unclassified because serious/minor count fields are absent, not imputed as zero. The categorical view retains every selected source record. There are 185 predictor category dimensions under exact identity fallbacks and limited evidence-supported direct mappings, compared with the paper's reported 132 encoded attributes; this difference is diagnostic, not a tuning target. The one-hot view has a separate class column, 0/1 features, and exact parity with item arrays for its 10,656 explicitly eligible records. Eligibility is an independent engineering decision, not a recovered author rule.
+
+All 21,052 fully empty 2019 source records remain in the raw CSV and canonical S16 artifact. They have no exact province label and therefore do not enter the three-province view; there was no additional content-based deletion. For 2023, the S16 full-file audit found 1,641 repeated `ACC_CODE` groups / 1,702 excess rows, all with distinct raw records. The S17 selected provinces contain 294 such groups / 318 excess rows. No row was deduplicated; event identity remains unresolved.
+
+The local Table I person-count aggregation is incomplete for MAJOR/MINOR because 2019 injury subtypes are absent. Output separates observed people counts and coverage and marks comparisons partial/non-comparable. Local provincial source-record totals are not arithmetically compared to the paper's 24,037 individual count.
+
+## BDA-STEP-12 / S26–S28 — SMOTE diagnostic, Apriori and CARs
+
+**Status: VERIFIED for the scoped audit, diagnostic and independent baseline mining; synthetic categorical mining BLOCKED; author-exact reproduction BLOCKED.** Final versioned run `...__af4da722bc4d` revalidated all STEP-11 input fingerprints and the six raw SHA-256 values. Of 23,862 selected source records, 10,656 met the frozen independent mining eligibility gate; the 13,206 noneligible rows were accounted for by exclusive first-applicable reasons (9,357 invalid month parse, 619 missing vehicle, 3,230 pre-2020).
+
+Per-province SMOTE-Tomek was executed with the frozen independent settings. Every resampled matrix had fractional values and factor-cardinality violations, so all three outputs remain `DIAGNOSTIC_ONLY` and were excluded from mining. The explicitly permitted unresampled source-record baseline completed full Apriori (`min_support=0.01`, `max_len=None`) and both compound-RHS and severity-only CAR families: 6,715 / 7,281 / 6,312 itemsets for Bangkok / Chonburi / Nakhon Ratchasima. Rules were generated at inclusive confidence 0.4; strict lift>1 counts are retained separately. No pruning or threshold-grid experiment ran.
+
+The Table III comparison figure and all run outputs are size/SHA-256 indexed by the run manifest. The local source-record class totals differ substantially from the paper table and are not asserted to share units, event scope, or historical snapshot. Exact source/mapping/severity/132-attribute and author sampling/rule-method blockers remain open. All 54 repository tests passed; source/input/output fingerprint checks, metric fixtures, and `git diff --check` passed. See the [STEP-12 record](implementation_logs/BDA-STEP-12_SMOTE_APRIORI_CARS.md) for per-province counts, resource use, hashes, and artifacts.
+
+Next authorized module recommendation: **BDA-STEP-13 — pruning, threshold-grid experiments, and published-results comparison**. Treat current rule outputs as an independent unresampled baseline and preserve the synthetic-data gate.
+
+## BDA-STEP-13 / S29–S31 rule pruning and threshold experiments
+
+**Status: VERIFIED for the independent unresampled baseline pruning policy, complete threshold grid, predeclared sensitivities, output comparisons, and indexed artifacts. AUTHOR-EXACT REPRODUCTION REMAINS BLOCKED.** Final run ID: `paper-grid-af4da722bc4d-7fae795de76c`; manifest: `artifacts/manifests/paper_grid_paper-grid-af4da722bc4d-7fae795de76c.json`. All 240 planned cells completed (48 core cells and 192 V6/V7/V8/V9 sensitivity cells); no grid cell was incomplete. The balanced SMOTE-Tomek branch remains excluded because every STEP-12 province output failed categorical validity.
+
+The frozen independent F09 policy removes a rule only when another rule has the same antecedent, a strict consequent superset, and confidence and lift no lower; comparisons use exact integer cross-products and a fixed candidate set. Stable ordering and a per-rule witness trace handle ties deterministically. At support 0.01/confidence 0.4, raw / lift-qualified / pruned counts by FATAL, MAJOR, MINOR were Bangkok `0/0/0, 0/0/0, 21,100/17,543/12,604`; Chonburi `0/0/0, 0/0/0, 20,551/17,142/11,207`; Nakhon Ratchasima `11/11/9, 0/0/0, 16,107/13,762/9,545`. These are independent local source-event rules, not the paper's balanced-population rule counts.
+
+The local aggregate at that operating point is 57,769 raw, 48,458 after lift, and 33,365 after pruning. Published Results cells sum to 12,531; replacing the Bangkok MAJOR Results value 341 with the Conclusion value 342 gives 12,532; Master Guide 12,030 remains unsupported. None is silently selected as authoritative. Chonburi FATAL has zero locally generated rules at every threshold in this unresampled baseline, so Table IV's candidate counts and Figure 4's 16 published counts are not reproduced here. All 30 example rules from Tables V–VII remain `NOT_COMPARABLE_NO_AUTHOR_TOKEN_CROSSWALK`; no category code semantics were invented. These gaps are compatible with different populations and unresolved method decisions and are not proof of a specific cause.
+
+The final manifest indexes six source hashes and 118 outputs, including all 96 retained-rule/trace files. Source hashes and output sizes/hashes matched; exact count-derived support/confidence/lift were checked for 231,025 retained rules across 48 mainline cells. The full repository suite passed (65 tests). Peak Python RSS was 117.95 MiB (Bangkok), 114.07 MiB (Chonburi), and 94.60 MiB (Nakhon Ratchasima); sequential province run times were 62.15 s, 70.34 s, and 35.52 s. No Spark process or dependency installation was used. Earlier failed/superseded pilot runs and corrections are itemized in the [STEP-13 log](implementation_logs/BDA-STEP-13_RULE_PRUNING_GRID.md); their outputs are not the final run.
+
+The S01–S31 issue cross-reference is appended to [DECISION_LOG.md](DECISION_LOG.md#bda-step-13-issue-resolution-cross-reference). No U01–U19 author-methodology state is resolved by numerical comparison. Existing logs are available for BDA-STEP-01, -02, and -04 through -12; BDA-STEP-03 has no standalone log and remains represented by the retrospective progress record. Historical command/output details absent from those records are explicitly `UNKNOWN`, not reconstructed as facts. The extension remains separate and has not been run. S32 is the next Master Guide section only if separately authorized; it requires a related-work review that was not performed in this ticket. The task-sequence label BDA-STEP-14 / S32 conflicts with the older BDA ticket mapping in `IMPLEMENTATION_PROTOCOL.md` (where BDA-STEP-14 is S20/S21). Reconcile the operational label before opening another step record. Exact author reproduction blockers do not invalidate the completed local baseline analysis, but prevent author-exact claims.
+
+Validation: the complete suite reported 65 passed; all 240 statuses are COMPLETE; six source fingerprints and 118 output hashes matched; all 48 primary pruning CSV/trace pairs and 231,025 retained-rule metric tuples passed; `git diff --check` passed. No raw data, earlier STEP-11/12 artifacts, Git history, branch, or remote was modified. No commit or push was made.
+
+Versioned outputs, file fingerprints, validation summaries, category profiles, class balance and two descriptive SVGs are indexed by `artifacts/manifests/paper_input_source-...79e4fe83.json`; see the [S17–S25 implementation record](implementation_logs/BDA-STEP-11_PAPER_PREPROCESSING.md). Python standard-library helpers and PySpark local[2] transformations were used; no packages were installed. Runtime: 201.564 seconds; Spark Java RSS at end: 2,635.7 MiB; WSL available memory: 3.657 GiB before and 1.092 GiB after. Spark caching was disabled. Avoid concurrent resource-intensive jobs.
+
+An earlier generated report version `...2e3ca7fa` contained an arithmetic field that compared source records with individuals; it is retained as an immutable earlier artifact. The final version `...79e4fe83` replaces that with `NOT_COMPARABLE_DIFFERENT_UNITS`; its manifest binds the corrected implementation hash. All 45 repository unit tests, source-hash verification, transaction parity checks, and `git diff --check` passed.
+
+At the STEP-11 checkpoint, remaining blockers included author location/collision group maps (U03), source snapshot identity (U01), event/severity unit semantics (U04), complete 2019 predictor availability, author 132-column vocabulary/missing-category behavior (U06/U08), and synthetic categorical validity (U09); at that point no S26–S28 experiment had run and STEP-12 was the requested next module. The results of that module are recorded below and in its dedicated log.
+
+
+## BDA-STEP-14 — Balanced mining sensitivity and parser recovery audit
+
+**Status: VERIFIED for diagnostic validity findings, two independent RandomOverSampler sensitivities, all 480 threshold-grid cells, numerical comparisons, and output fingerprinting. AUTHOR-EXACT SMOTE-TOMEK REPRODUCTION REMAINS BLOCKED.** Full evidence and limitations: [STEP-14 implementation log](implementation_logs/BDA-STEP-14_BALANCED_MINING_SENSITIVITY.md). Final run `balanced-sensitivity-c68682b184b2bc92-2b9cf960b11b`; its ignored manifest indexes 271 generated files.
+
+- Reinspection of STEP-12 outputs confirms the SMOTE-Tomek matrices contain 17,935–44,167 fractional one-hot cells per province and invalid multi-active collision/location/weather factors. Severity remained separate. These outputs remain diagnostic-only; they were not rounded, repaired, or mined. No SMOTENC experiment ran.
+- A strict read-only audit found all 9,357 frozen invalid-month exclusions are uniquely valid M/D/YYYY records where D/M/YYYY is impossible. The separate `UNAMBIGUOUS_MDY_RECOVERY` branch adds 8,928 records that pass all unchanged non-month gates; 429 still fail another frozen gate. Ambiguous slash dates (7,258) remain unchanged. The original baseline and its counts are untouched.
+- RandomOverSampler (`auto`, seed 42) duplicates complete source rows. Across all six province/population matrices, binary values, factor cardinality, class labels, source lineage, and exact repeated-run determinism passed. Frozen baseline and date-recovery branches remain separate, independently labeled populations.
+- The complete Apriori/CAR/F09 and five-variant grid completed **480/480 cells** (3 provinces × 2 populations × 80 cells). Published Table III/IV–VII and Figure 4 comparisons are numeric diagnostics only. ROS is not presented as the authors' SMOTE-Tomek method; author-equivalent units/settings remain unresolved.
+- WSL available memory was checked before each province; jobs ran sequentially after available RAM recovered above the 3 GiB start gate. Python process peak RSS was about 265 MiB Nakhon, 335 MiB Bangkok, and 294 MiB Chonburi. No packages were installed; Spark handled versioned Parquet selection/audit, while Python performed sampling/mining/rules/figures.
+- The current operational BDA-STEP-14 ticket covers this S26–S31 balanced sensitivity. It does not complete Master Guide S32, which remains NOT COMPLETED. The older planning-label mismatch is explicitly cross-referenced in the [decision log](DECISION_LOG.md#bda-step-14--balanced-sensitivity-evidence-and-operational-crosswalk); no Master Guide identifier was renumbered.
+
+Generated outputs include `data/paper_balanced/<run_id>/`, `artifacts/paper/balanced_sensitivity/<run_id>/`, `results/paper_reproduction/balanced_sensitivity/<run_id>/`, four SVGs under `visualizations/paper_reproduction/balanced_sensitivity/<run_id>/`, and the hash-indexed manifest under `artifacts/manifests/`. Six raw SHA-256 hashes remain unchanged. The full test suite, final fingerprint audit, `git diff --check`, and final working-tree state are recorded in the BDA-STEP-14 handover.
+
+Next recommended action: **BDA-STEP-15 — final reproduction report**, after approval. Preserve the valid unresampled baseline, ROS and parser-recovery sensitivities, diagnostic-only invalid SMOTE branch, paper-versus-local differences, and all unresolved U01–U19 limitations. This step does not authorize the Spark stability-aware extension.
+
+## BDA-STEP-15 — Final paper reproduction report
+
+**Status: VERIFIED for final evidence consolidation, current source/artifact fingerprint checks, comparison tables, figures and documentation. AUTHOR-EXACT REPRODUCTION REMAINS BLOCKED.** Full account: [BDA-STEP-15 log](implementation_logs/BDA-STEP-15_FINAL_REPRODUCTION.md); academic synthesis: [final report](PAPER_REPRODUCTION_FINAL_REPORT.md); issue-by-issue history: [findings register](REPRODUCTION_FINDINGS_REGISTER.md); run identities and hashes: [reproducibility summary](REPRODUCIBILITY_SUMMARY.md).
+
+The final report uses source ID `c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45`, STEP-13 run `paper-grid-af4da722bc4d-7fae795de76c` and STEP-14 run `balanced-sensitivity-c68682b184b2bc92-2b9cf960b11b`. Source hashes were rechecked; the recorded outputs matched 30 STEP-11, 41 STEP-12, 118 STEP-13 and 271 STEP-14 manifest entries. The unresampled and ROS grids remain complete at 240/240 and 480/480. No expensive experiments were repeated.
+
+The versioned report products are under `results/paper_reproduction/final_report/c68682b184b2-7fae795de76c-2b9cf960b11b-v3/`; nine readable SVG/PNG pairs are under the corresponding `visualizations/paper_reproduction/final_report/` folder. V1/V2 draft output directories are retained but superseded and are not the final report. The full repository suite passed: **81 tests** with 14 Matplotlib/PyParsing deprecation warnings. `git diff --check` passed. U01–U19 remain open as author-evidence issues; Master Guide S32 and the Spark extension have not started.
+
+
+## BDA-STEP-16 — Academic DOCX report
+
+**Status: VERIFIED for editable DOCX package generation, content structure, source-hash preservation, and final v3 figure embedding. Visual page rendering remains unverified because no compatible renderer was available.**
+
+Created `reports/BDA_Original_Paper_Reproduction_Complete_Report.docx` (729,366 bytes) and `docs/implementation_logs/BDA-STEP-16_ACADEMIC_DOCX_REPORT.md`. The report consolidates BDA-STEP-01–15 evidence, final v3 manifests/results, all U01–U19 issues, the BDA/Master Guide crosswalk, technology usage, and the recorded error/resolution chronology. It contains 20 numbered content sections, 15 tables, a Word-compatible TOC field, and all nine final v3 PNG figures.
+
+The DOCX was reopened as a ZIP package; all XML/relationship parts parsed, table widths fit the configured text width, image relationships resolved, and embedded PNG payloads exactly matched the final v3 sources with valid CRCs. Six raw CSV SHA-256 values still match the existing source manifest. `git diff --check` passed. No package was installed and no raw data, experiment artifact, code, or prior figure was changed. The TOC may need updating in Word; pagination and visual table flow could not be checked without a DOCX renderer.
+
+Author-exact reproduction remains blocked by U01–U19 and the recorded paper/guide discrepancies. Master Guide S32 and the Spark stability-aware extension remain not started.
