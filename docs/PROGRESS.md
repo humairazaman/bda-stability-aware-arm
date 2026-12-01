@@ -1,11 +1,19 @@
 # BDA Stability-Aware ARM — Progress Tracker
 
-Last updated: 17 November 2026, BDA-STEP-15 (final independent reconstruction report and artifact audit; author-exact reproduction blocked).
+Last updated: 29 November 2026, BDA-FINAL-CLOSEOUT (final closeout and non-research integrity audit).
 Initial setup date: 11 November 2026.
+
+## Final closeout status — 29 November 2026
+
+The original-paper independent reconstruction (BDA-STEP-01–16) and the Spark stability-aware extension (S32–S44) are complete within their documented independent-reconstruction scope. Registered sensitivities, 2025 validation, 2026 partial-YTD validation, the initial spatial × temporal audit, and matched-window 2025/2026 validation have recorded outputs and verification evidence. This does **not** establish author-exact reproduction, prospective timing for 2026, statistical significance, causal effects, or external generalization. The matched-window classification covers 190 locked rules: 47 regionally and temporally stable, 5 regionally stable but temporally unstable, 36 regionally unstable but temporally stable, 36 unstable on both axes, and 66 with insufficient temporal evidence. The temporal totals are 83 stable, 41 unstable, and 66 insufficient. 2026 remains `PARTIAL_YTD_JAN_OCT_2026`.
+
+Closeout evidence and claim boundaries are consolidated in [FINAL_PROJECT_CLOSEOUT.md](FINAL_PROJECT_CLOSEOUT.md); the operational audit is [BDA-FINAL-CLOSEOUT.md](implementation_logs/BDA-FINAL-CLOSEOUT.md). The extension's append-only Word record is `stability_aware_extension/EXTENSION_MASTER_PROGRESS.docx`. Existing failed/incomplete run records remain preserved as historical evidence.
+
+The entries below that describe the extension as not started are **historical snapshots as of BDA-STEP-15 / 17 November 2026**, not current status.
 
 ## Current stage and evidence policy
 
-All authorized operational work through BDA-STEP-15 is complete within its recorded scope. The final independent reconstruction report audits the 149,906-row source profile, 23,862 exact-province records, 10,656-row frozen mining population, 240/240 unresampled grid cells, and 480/480 ROS sensitivity cells. The invalid categorical SMOTE-Tomek diagnostic remains unmined. Author-exact reproduction remains blocked by unresolved U01–U19 evidence and target inconsistencies. Master Guide S32 and the Spark stability-aware extension have not started.
+As at BDA-STEP-15 (17 November 2026), authorized operational work through that step was complete within its recorded scope. The final independent reconstruction report audited the 149,906-row source profile, 23,862 exact-province records, 10,656-row frozen mining population, 240/240 unresampled grid cells, and 480/480 ROS sensitivity cells. The invalid categorical SMOTE-Tomek diagnostic remains unmined. Author-exact reproduction remains blocked by unresolved U01–U19 evidence and target inconsistencies. At that historical checkpoint Master Guide S32 and the Spark extension had not started; subsequent extension steps are recorded in the closeout and extension progress document.
 
 The following paragraph is a preserved **historical STEP-12 status snapshot**, superseded by the later STEP-13–15 entries below: Environment setup and STEP-11 preprocessing remain complete within their recorded scopes. BDA-STEP-12 implemented S26–S28: the 10,656 eligible source-record transactions were audited; per-province SMOTE-Tomek diagnostics failed categorical validity and were not mined; complete Apriori/CAR analyses ran on the separately labeled original unresampled independent-reconstruction population. Exact paper equivalence remains blocked. Pruning and the full support/confidence grid have not started; the Spark stability-aware extension has not started. S01, V01, S02 and the STEP-07 protocol freeze retain their bounded statuses. Author-evidence gaps remain unresolved.
 
@@ -30,10 +38,11 @@ VERIFIED means supporting evidence exists for the stated scope. A historical suc
 | BDA-STEP-13 / S29–S31 | VERIFIED for independent F09 pruning, complete 240-cell unresampled threshold grid, comparisons and indexed outputs; author-exact reproduction BLOCKED | [Rule pruning and threshold grid](implementation_logs/BDA-STEP-13_RULE_PRUNING_GRID.md) |
 | BDA-STEP-14 / S26–S31 sensitivity crosswalk | VERIFIED for SMOTE validity audit, 8,928-row M/D recovery sensitivity, two valid ROS branches, complete 480-cell grid and 271 indexed outputs; S32 NOT COMPLETED | [Balanced sensitivity record](implementation_logs/BDA-STEP-14_BALANCED_MINING_SENSITIVITY.md) |
 | BDA-STEP-15 | VERIFIED for final report, comparison tables, figures and revalidation of STEP-11–14 manifests; author-exact reproduction BLOCKED | [Final reproduction record](implementation_logs/BDA-STEP-15_FINAL_REPRODUCTION.md) |
+| BDA-FINAL-CLOSEOUT | VERIFIED for final status reconciliation, source/artifact integrity, non-research checks and append-only DOCX update; no experiments or Git-history changes | [Final closeout record](implementation_logs/BDA-FINAL-CLOSEOUT.md) |
 
 The paragraph below is retained as a historical STEP-12 checkpoint; it was superseded by the later entries above: Last completed operational step: BDA-STEP-12 / S26–S28, VERIFIED for its bounded audit, sampler diagnostic and complete independent baseline mining. Synthetic rows remain DIAGNOSTIC_ONLY and were not mined. Exact paper reproduction remains BLOCKED by source-snapshot, grouping, event/severity, 132-feature-vocabulary and other author-method uncertainties. Pruning and the full threshold grid remain pending STEP-13; the Spark stability-aware extension has not started.
 
-**Current verified checkpoint:** BDA-STEP-15 is complete for reporting. The unresampled grid is 240/240 complete and the STEP-14 ROS grid is 480/480 complete. These are independent reconstructions; author-exact reproduction is not achieved. S32 and the Spark stability-aware extension have not started.
+**Historical STEP-15 checkpoint:** BDA-STEP-15 was complete for reporting; the unresampled grid was 240/240 and the STEP-14 ROS grid 480/480 complete. Those are independent reconstructions; author-exact reproduction was not achieved. S32 and the Spark extension had not started at that checkpoint.
 
 ## Historical repository snapshot recorded during STEP-03
 
@@ -141,7 +150,7 @@ Master guide Markdown and DOCX both state Version 1.0, prepared 11 November 2026
 | S16–S25 | VERIFIED within bounded implementation scopes: canonical preservation, province/category/severity processing, independent encoding and validated transaction views; exact paper equivalence remains blocked |
 | S26–S28 | VERIFIED for independent diagnostic/baseline scope in STEP-12; SMOTE output invalid for categorical mining; baseline Apriori/CAR complete |
 | S29–S31 | Pruning, full threshold-grid and published-rule numerical comparison pending STEP-13; no author-exact reproduction claim |
-| S32–S44 | Novelty review, extension protocol/implementation, holdout evaluation, comparisons and final handoff pending |
+| S32–S44 | Completed within the documented bounded extension scope: related-work review, regional Spark FP-Growth, stability-aware selection, locked holdout evaluation, sensitivities, temporal validations and final handoff; see extension progress and final closeout |
 
 S01 specification, V01 local visual inspection and S02 classification are complete within their stated scopes. BDA-STEP-07 froze the preparation protocol. BDA-STEP-08 completed S14 current-byte provenance, and BDA-STEP-09 completed S15 profiling. The guide nominally lists S03 after S02; existing setup evidence was reconciled instead of reinstalling it.
 
@@ -173,7 +182,7 @@ These findings qualify earlier historical guide-derived summaries. All table val
 
 Historical STEP-05 recommendation was S02 investigation; STEP-06 now completes it. STEP-05 did not search author supplements. STEP-06 did search official metadata, publisher/author pages and library documentation, without recovering a complete author protocol. Neither step contacted authors, created raw manifests, parsed CSVs, implemented algorithms or ran experiments. U19 now has an explicitly proposed joint-occurrence interpretation, not a recovered author-code resolution.
 
-Current-file source fingerprinting (S14), strict profiling (S15), canonical preservation (S16), and bounded independent preprocessing (S17–S25) are complete for the existing six files. No original-paper resampling/rule-mining or stability-aware extension experiments have started.
+At the STEP-15 snapshot, current-file source fingerprinting (S14), strict profiling (S15), canonical preservation (S16), and bounded independent preprocessing (S17–S25) were complete for the original six files, while extension experiments had not started. Later extension/temporal work is recorded in the final closeout; original-paper SMOTE-Tomek's invalid categorical outputs remain diagnostic-only.
 
 ## BDA-STEP-03 reconciliation record
 

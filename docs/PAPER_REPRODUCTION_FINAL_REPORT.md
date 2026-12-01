@@ -1,5 +1,7 @@
 # Final Paper Reproduction Report
 
+**Snapshot scope:** This Paper 1 report records evidence available through BDA-STEP-15 (17 November 2026). The separate Spark extension and temporal-validation work were completed later and are summarized in [the final project closeout](FINAL_PROJECT_CLOSEOUT.md); this report's Paper 1 findings and claim boundaries remain unchanged.
+
 ## Abstract
 
 This report consolidates the verified implementation and experimental evidence available through BDA-STEP-14 for an independent reconstruction of *Association Rule Mining of Road Traffic Accidents in Thailand* (Kuptabut and Songleknok, 2025). The six locally supplied annual TRAMS files contain 149,906 parsed records, whereas the paper reports a historical national source population of 129,033. The locally verified pipeline preserves raw provenance, constructs an explicitly independent event-record representation, completes an unresampled Apriori/CAR baseline and two RandomOverSampler (ROS) sensitivities, and records where the paper's SMOTE-Tomek output is invalid for categorical transaction mining. The mining grids completed 240/240 unresampled cells and 480/480 ROS sensitivity cells. These are completed independent reconstructions; author-exact reproduction remains blocked by source-snapshot, mapping, unit, resampling, rule-semantics and target inconsistencies.

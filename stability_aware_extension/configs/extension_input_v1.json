@@ -7,6 +7,7 @@
   "items_path": "data/transactions/source-c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45__paper-independent-identity-categories-v1-0dab0e14-e35791df-79e4fe83/items",
   "categorical_path": "data/categorical/source-c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45__paper-independent-identity-categories-v1-0dab0e14-e35791df-79e4fe83/records",
   "expected_rows": 10656,
+  "expected_categorical_rows": 23862,
   "expected_regions": {
     "BANGKOK": 5112,
     "CHONBURI": 3140,

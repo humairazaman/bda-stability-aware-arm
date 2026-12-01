@@ -1,0 +1,39 @@
+{
+  "config_id": "matched-temporal-2025-2026-v1",
+  "source_id": "c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45",
+  "step11_artifact_id": "source-c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45__paper-independent-identity-categories-v1-0dab0e14-e35791df-79e4fe83",
+  "step11_manifest": "artifacts/manifests/paper_input_source-c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45__paper-independent-identity-categories-v1-0dab0e14-e35791df-79e4fe83.json",
+  "step11_manifest_sha256": "5c19cea7c985a72bb2d40fe3bd99396710e07e4d376e8856b688be8031e4d719",
+  "month_token_policy": "STEP-11 items contain exactly one bare calendar-month token in the range 1..12; include matched Jan-Oct rows only when exactly one token in 1..10 is present.",
+  "periods": {
+    "historical": {"label": "POOLED_2020_2024_JAN_OCT", "years": [2020, 2021, 2022, 2023, 2024], "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]},
+    "2025": {"label": "JAN_OCT_2025", "start_date": "2025-01-01", "end_date": "2025-10-31", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]},
+    "2026": {"label": "JAN_OCT_2026", "start_date": "2026-01-01", "end_date": "2026-10-31", "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
+  },
+  "expected_temporal_populations": {
+    "2025": {"total": 4282, "by_region": {"BANGKOK": 2115, "CHONBURI": 1233, "NAKHON_RATCHASIMA": 934}},
+    "2026": {"total": 3854, "by_region": {"BANGKOK": 1915, "CHONBURI": 1078, "NAKHON_RATCHASIMA": 861}}
+  },
+  "primary_methods_group": "four_method_selected_rule_ids",
+  "folds": {"holdout_bangkok": "BANGKOK", "holdout_chonburi": "CHONBURI", "holdout_nakhon_ratchasima": "NAKHON_RATCHASIMA"},
+  "inputs": {
+    "selection_run_id": "selection-discovery-selection-v1-c68682b184b2-cfg-8f3cbda0db-code-09bab3e1e2",
+    "selection_root": "stability_aware_extension/results/selection/selection-discovery-selection-v1-c68682b184b2-cfg-8f3cbda0db-code-09bab3e1e2",
+    "selection_manifest_sha256": "0e19e9773b0a6b749deaede93a66da38af9c7aa1ef40f75706c6525543282982",
+    "selection_lock_sha256": "f6462714537cd05fa8a50c2aa3d199a052fb5ce85901fceb9dac7dbb99734abb",
+    "temporal_2025_run_id": "temporal-2025-v1-b163fa91170f-cfg-c657ad93ba-code-82862e59f4",
+    "temporal_2025_root": "stability_aware_extension/results/temporal/2025/temporal-2025-v1-b163fa91170f-cfg-c657ad93ba-code-82862e59f4",
+    "temporal_2025_manifest_sha256": "08e7f361663990715c2a839159ce296f6f64f1bed92445de7bb7841a905f1cb9",
+    "temporal_2026_run_id": "temporal-2026-v1-42cdd12055c5-cfg-f2072e01b0-code-0a26112d02",
+    "temporal_2026_root": "stability_aware_extension/results/temporal/2026/temporal-2026-v1-42cdd12055c5-cfg-f2072e01b0-code-0a26112d02",
+    "temporal_2026_manifest_sha256": "46fdd445988e20262f1966bbcacfe647c5831d5315f631aa239960021e1d0db7",
+    "spatial_temporal_run_id": "spatial-temporal-v1-c68682b184b2-inputs-2b34b5e152-cfg-56f9d190bf-code-cdcf2207ad",
+    "spatial_temporal_root": "stability_aware_extension/results/temporal/spatial_temporal/spatial-temporal-v1-c68682b184b2-inputs-2b34b5e152-cfg-56f9d190bf-code-cdcf2207ad",
+    "spatial_temporal_manifest_sha256": "7ce7a4b14177101e111c3ce60c3d98a6143508743c3ce8af49087734280906ee"
+  },
+  "metrics": {"min_antecedent_count": 20, "min_joint_count": 5, "min_support_numerator": 2, "min_support_denominator": 1000, "require_lift_greater_than_one": true},
+  "stability": {"confidence_range_max_inclusive": 0.1},
+  "historical_spark": {"master": "local[2]", "driver_memory": "2g", "shuffle_partitions": 4, "max_driver_rows": 12000},
+  "resource_gates": {"min_available_memory_gib": 2.5, "min_free_disk_gib": 1.0},
+  "output_root": "stability_aware_extension/results/temporal/matched_2025_2026"
+}

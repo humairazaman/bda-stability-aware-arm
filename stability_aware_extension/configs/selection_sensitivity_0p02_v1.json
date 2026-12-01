@@ -1,0 +1,16 @@
+{
+  "config_id": "discovery-selection-sensitivity-0p02-v1",
+  "regional_metrics_config": "stability_aware_extension/configs/regional_metrics_sensitivity_0p02_v1.json",
+  "regional_metrics_run_id": "regional-metrics-regional-metrics-sensitivity-0p02-v1-c68682b184b2-cfg-5a776cb643-code-95f260c2fa",
+  "target_k": 25,
+  "stability_penalty_lambda": 0.5,
+  "pooled_confidence_filter": 0.4,
+  "evidence_floor": {
+    "min_antecedent_count": 20,
+    "min_joint_count": 5,
+    "min_support_numerator": 2,
+    "min_support_denominator": 1000,
+    "require_lift_greater_than_one": true
+  },
+  "output_root": "stability_aware_extension/results/selection_sensitivity"
+}

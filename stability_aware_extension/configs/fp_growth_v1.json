@@ -1,0 +1,28 @@
+{
+  "config_id": "spark-fp-growth-v1",
+  "input_audit_run_id": "input-audit-regional-input-audit-v1-0299dd07990e1e69",
+  "input_audit_json": "stability_aware_extension/results/input-audit-regional-input-audit-v1-0299dd07990e1e69/input_validation.json",
+  "input_audit_config": "stability_aware_extension/configs/extension_input_v1.json",
+  "step11_manifest": "artifacts/manifests/paper_input_source-c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45__paper-independent-identity-categories-v1-0dab0e14-e35791df-79e4fe83.json",
+  "source_id": "c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45",
+  "step11_artifact_id": "source-c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45__paper-independent-identity-categories-v1-0dab0e14-e35791df-79e4fe83",
+  "items_path": "data/transactions/source-c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45__paper-independent-identity-categories-v1-0dab0e14-e35791df-79e4fe83/items",
+  "fold_manifest_csv": "stability_aware_extension/results/input-audit-regional-input-audit-v1-0299dd07990e1e69/fold_manifest.csv",
+  "expected_regions": ["BANGKOK", "CHONBURI", "NAKHON_RATCHASIMA"],
+  "main_min_support": 0.01,
+  "pilot_min_support": 0.02,
+  "pilot_fold_id": "holdout_bangkok",
+  "min_confidence_for_rule_generation": 0.0,
+  "max_antecedent_predictors": 3,
+  "spark": {
+    "master": "local[2]",
+    "driver_memory": "2g",
+    "shuffle_partitions": 4,
+    "fpgrowth_partitions": 4,
+    "min_available_memory_gib": 3.0,
+    "min_free_disk_gib": 5.0,
+    "cache_input": false,
+    "event_log": true
+  },
+  "output_root": "stability_aware_extension/results/fp_growth"
+}

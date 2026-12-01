@@ -1,0 +1,55 @@
+{
+  "config_id": "temporal-validation-2025-v1",
+  "source_intake_manifest": "artifacts/manifests/temporal_sources_2025_2026_v1.json",
+  "source_filename": "accident2025.csv",
+  "expected_source_sha256": "b163fa91170fa7df76b8d71b4eb629ff7ca4ef220bea6c3660e244fbe7e5616d",
+  "historical_source_id": "c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45",
+  "step11_artifact_id": "source-c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45__paper-independent-identity-categories-v1-0dab0e14-e35791df-79e4fe83",
+  "selection_run_id": "selection-discovery-selection-v1-c68682b184b2-cfg-8f3cbda0db-code-09bab3e1e2",
+  "historical_evaluation_run_id": "evaluation-locked-holdout-evaluation-v1-c68682b184b2-cfg-52402b3dc3-code-eae0eda74e",
+  "province_aliases": {
+    "กรุงเทพมหานคร": "BANGKOK",
+    "ชลบุรี": "CHONBURI",
+    "นครราชสีมา": "NAKHON_RATCHASIMA"
+  },
+  "date_adapter": {
+    "supported_representations": ["excel_serial_integer_day", "D/M/YYYY", "YYYY-MM-DD"],
+    "excel_epoch": "1899-12-30",
+    "serial_policy": "integer_day_only; reject fractional serials",
+    "year_check": "parsed occurrence date must be in temporal_year"
+  },
+  "temporal_year": 2025,
+  "expected_pre_scoring_counts": {
+    "raw_rows": 23715,
+    "eligible_by_region": {
+      "BANGKOK": 2544,
+      "CHONBURI": 1513,
+      "NAKHON_RATCHASIMA": 1121
+    },
+    "eligible_total": 5178,
+    "overlap_with_historical_acc_code": 0
+  },
+  "overlap_policy": "BLOCK_IF_ANY_EXACT_ACC_CODE_MATCH_WITH_2020_2024",
+  "metrics": {
+    "min_antecedent_count": 20,
+    "min_joint_count": 5,
+    "min_support_numerator": 2,
+    "min_support_denominator": 1000,
+    "require_lift_greater_than_one": true
+  },
+  "execution": {
+    "engine": "Python standard-library streaming CSV with bounded 2025 eligible transaction list",
+    "concurrency": 1,
+    "min_available_memory_gib": 3.0,
+    "min_free_disk_gib": 5.0,
+    "max_candidate_transaction_pairs": 2000000,
+    "expected_max_transaction_rows": 5178
+  },
+  "output_root": "stability_aware_extension/results/temporal/2025",
+  "historical_raw_manifest": "artifacts/manifests/raw_sources.json",
+  "category_mapping": "configs/category_mappings.yaml",
+  "selection_config": "stability_aware_extension/configs/selection_v1.json",
+  "selection_run_root": "stability_aware_extension/results/selection/selection-discovery-selection-v1-c68682b184b2-cfg-8f3cbda0db-code-09bab3e1e2",
+  "historical_evaluation_config": "stability_aware_extension/configs/evaluation_v1.json",
+  "historical_evaluation_root": "stability_aware_extension/results/evaluation/evaluation-locked-holdout-evaluation-v1-c68682b184b2-cfg-52402b3dc3-code-eae0eda74e"
+}

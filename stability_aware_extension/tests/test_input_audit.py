@@ -37,7 +37,8 @@ def test_cross_region_event_identity_is_reported_as_leakage():
     records = [
         {"source_row_id": "r1", "source_event_id": "same", "region": "BANGKOK", "severity_label": "MINOR", "items": ["ROAD_HIG", "SEVERITY_MINOR"]},
         {"source_row_id": "r2", "source_event_id": "same", "region": "CHONBURI", "severity_label": "FATAL", "items": ["ROAD_RUR", "SEVERITY_FATAL"]},
+        {"source_row_id": "r3", "source_event_id": "other", "region": "NAKHON_RATCHASIMA", "severity_label": "MAJOR", "items": ["ROAD_EXP", "SEVERITY_MAJOR"]},
     ]
-    summary = validate_fold_records(records, {"BANGKOK": 1, "CHONBURI": 1})
+    summary = validate_fold_records(records, {"BANGKOK": 1, "CHONBURI": 1, "NAKHON_RATCHASIMA": 1})
     assert summary["cross_region_duplicate_event_ids"] == ["same"]
     assert summary["status"] == "FAIL"

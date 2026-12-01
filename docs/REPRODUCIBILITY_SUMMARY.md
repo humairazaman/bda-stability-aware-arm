@@ -15,7 +15,7 @@
 
 The complete six-file source hashes and byte sizes remain in `artifacts/manifests/raw_sources.json`. Source URL and acquisition date are `UNKNOWN`. Earlier failed and superseded manifests and output directories are retained, but only the final IDs above support the final claims.
 
-## Verified environment
+## Environment verified at the STEP-15 snapshot
 
 | Component | Version |
 |---|---:|
@@ -30,7 +30,7 @@ The complete six-file source hashes and byte sizes remain in `artifacts/manifest
 | mlxtend | 0.23.4 |
 | Matplotlib | 3.10.1 |
 
-No dependency was installed during STEP-15. PySpark was used for bounded source ingestion/preprocessing and recovery-population Parquet audit/selection. Python performed Apriori, CAR generation, metric calculations, pruning, threshold grids and final report figures. PySpark FP-Growth and the stability-aware extension remain unrun.
+No dependency was installed during STEP-15. At that report snapshot, PySpark was used for bounded source ingestion/preprocessing and recovery-population Parquet audit/selection, while Python performed Apriori, CAR generation, metric calculations, pruning, threshold grids and final report figures. Subsequent extension work is summarized in the closeout addendum below: PySpark FP-Growth and held-out regional/temporal scoring were executed in the separate extension branch.
 
 ## Verified populations and experimental states
 
@@ -42,7 +42,7 @@ No dependency was installed during STEP-15. PySpark was used for bounded source 
 - STEP-12 author-style SMOTE-Tomek diagnostic: invalid fractional/factor category representation; not mined.
 - Frozen-gate ROS and M/D-recovery ROS: valid duplicate-row sensitivity branches; 480/480 grid cells complete. These are not attributed to the authors.
 - Author-exact reproduction: blocked by U01–U19 evidence gaps and contradictions; see `REPRODUCTION_FINDINGS_REGISTER.md`.
-- Master Guide S32 and the stability-aware Spark extension: not started.
+- At the STEP-15 snapshot, Master Guide S32 and the stability-aware Spark extension had not started. Their later completion status is recorded in the closeout addendum below.
 
 ## Artifact fingerprints rechecked in STEP-15
 
@@ -71,9 +71,19 @@ Final report generation rehashed existing artifacts and source files and rendere
 
 Previous verified work recorded sequential per-province execution. STEP-13 Python peak RSS was approximately 94.60–117.95 MiB with 35.52–70.34 s per province. STEP-14 peak RSS was approximately 265–335 MiB with 39–50 s per province; WSL available memory was checked between jobs and runs waited for the recorded >3 GiB start gate. STEP-11 Spark processing used `local[2]`, 2 GiB driver memory, four shuffle partitions and no cache; observed Java RSS reached about 2.64 GiB and available memory fell to about 1.09 GiB after that earlier preprocessing run. These are historical run observations, not STEP-15 resource measurements.
 
-## Warnings and known evidence gaps
+## Warnings and known evidence gaps at STEP-15 snapshot
 
 - Report plotting emitted one Matplotlib warning that a colorbar axes was not fully compatible with `tight_layout`; the PNG/SVG outputs passed structural/readability validation. No Thai-glyph warning remained after figure labels used source-field positions rather than unsupported Thai font glyphs.
 - The local STEP-15 report generator is `src/bda_arm/reproduction/final_report.py`; generation command and any corrected draft attempt are recorded in `BDA-STEP-15_FINAL_REPRODUCTION.md`.
 - Paper Table I/III units may differ from local event/source-record populations. Table IV's counting unit is unresolved. Tables V–VII cannot be token-matched without the author's category crosswalk. Figures 2/3 have no exact bar-value labels.
 - Reported 12,030, 12,531 and 12,532 totals remain separate. Bangkok MAJOR 341 and 342 remain separate. No target was selected by tuning local outputs.
+
+## Closeout addendum — 29 November 2026
+
+This later addendum does not rewrite the Paper 1 reproduction snapshot above. The original-paper branch remains a verified independent reconstruction, not an author-exact reproduction; U01–U19 and the paper's published numerical contradictions remain unresolved where identified in the final closeout.
+
+The separate Spark extension completed regional FP-Growth, stability-aware selection, locked held-out regional evaluation, registered descriptive sensitivities, and temporal validation. The 2025 and 2026 temporal files have separate provenance manifests from the six-file Paper 1 source set. Experiment A was verified on 5,178 eligible 2025 records. Experiment B was verified on 3,854 records and remains labeled `PARTIAL_YTD_JAN_OCT_2026`; prospective timing is not independently verified. The matched Jan–Oct comparison verified 4,282 2025 and 3,854 2026 records across 190 frozen rules.
+
+Matched spatial × temporal classification: 47 rules were stable on both axes; 5 regionally stable but temporally unstable; 36 regionally unstable but temporally stable; 36 unstable on both; and 66 had insufficient temporal evidence. Temporal totals were 83 stable, 41 unstable, and 66 insufficient. These are descriptive classifications, not significance tests. The regional design contains three held-out province folds and does not establish external generalization.
+
+Current closeout integrity check: 156 tests passed (14 Matplotlib/PyParsing deprecation warnings); compileall and JSON parsing passed; the Paper 1 v3 report manifest indexed 33 products with matching recorded sizes/hashes; 33 extension run manifests indexed 391 output files with matching sizes/hashes; and all eight raw CSVs matched the two applicable source manifests. Runtime check on 29 November 2026 reported Python 3.12.3, OpenJDK 17.0.21.1, PySpark 4.3.0 and the dependency versions listed in `docs/FINAL_PROJECT_CLOSEOUT.md`. The closeout audit and paths are in `docs/FINAL_PROJECT_CLOSEOUT.md` and `docs/implementation_logs/BDA-FINAL-CLOSEOUT.md`.

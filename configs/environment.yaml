@@ -11,7 +11,7 @@ operating_system:
 
 runtime:
   python: "3.12.3"
-  java: "17.0.21.0.3"
+  java: "17.0.21.1"
   pyspark: "4.3.0"
   numpy: "2.2.6"
   py4j: "0.10.9.9"
@@ -33,6 +33,8 @@ hardware:
 
 dataset:
   source: "Thailand TRAMS Road Accident Data"
+  # The original-paper profile used these six source files; 2025/2026 temporal
+  # validation inputs are separately fingerprinted in the extension manifests.
   years: [2019, 2020, 2021, 2022, 2023, 2024]
   raw_directory: "data/raw/trams_2019_2024"
   files: 6
@@ -49,5 +51,8 @@ verification:
 notes:
   - "Spark settings are initial values for an 8 GB laptop."
   - "Smoke tests used artificial sample data."
-  - "Paper reproduction and extension experiments have not started."
-  - "Source CSV schemas and record counts are not yet validated."
+  - "The smoke-test statements above are historical setup evidence, not final research validation."
+  - "The original-paper independent reconstruction and Spark stability-aware extension have completed their documented scopes; see docs/FINAL_PROJECT_CLOSEOUT.md."
+  - "Author-exact reproduction remains blocked by open U01-U19 evidence and published-target inconsistencies."
+  - "Temporal validation used separately fingerprinted 2025 and 2026 source files; 2026 is PARTIAL_YTD_JAN_OCT_2026 and prospective timing is not independently verified."
+  - "The original six source CSVs remain the immutable Paper 1 source set; later temporal files are not silently folded into its historical source manifest."

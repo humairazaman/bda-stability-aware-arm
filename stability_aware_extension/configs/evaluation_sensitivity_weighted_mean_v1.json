@@ -1,0 +1,23 @@
+{
+  "candidate_batch_size": 250,
+  "config_id": "locked-holdout-evaluation-sensitivity-weighted-mean-v1",
+  "evidence_floor": {
+    "min_antecedent_count": 20,
+    "min_joint_count": 5,
+    "min_support_denominator": 1000,
+    "min_support_numerator": 2
+  },
+  "max_candidate_transaction_pairs": 2000000,
+  "max_selected_candidates_per_fold": 200,
+  "output_root": "stability_aware_extension/results/evaluation_sensitivity",
+  "selection_config": "stability_aware_extension/configs/selection_sensitivity_weighted_mean_v1.json",
+  "selection_run_id": "weighted-selection-discovery-selection-sensitivity-weighted-mean-v1-c68682b184b2-cfg-079de35f8a-code-3309a2436d",
+  "spark": {
+    "driver_memory": "2g",
+    "event_log": true,
+    "master": "local[2]",
+    "min_available_memory_gib": 3.0,
+    "min_free_disk_gib": 5.0,
+    "shuffle_partitions": 4
+  }
+}

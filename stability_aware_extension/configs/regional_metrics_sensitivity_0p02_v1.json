@@ -1,0 +1,17 @@
+{
+  "config_id": "regional-metrics-sensitivity-0p02-v1",
+  "fp_growth_config": "stability_aware_extension/configs/fp_growth_v1.json",
+  "mining_run_id": "spark-fpgrowth-spark-fp-growth-v1-c68682b184b2-cfg-d4e05e6e69-code-5ac3e4c045-all-folds-s0p020000",
+  "max_candidates_per_fold": 25000,
+  "max_candidate_transaction_pairs": 2000000,
+  "candidate_batch_size": 250,
+  "spark": {
+    "master": "local[2]",
+    "driver_memory": "2g",
+    "shuffle_partitions": 4,
+    "min_available_memory_gib": 3.0,
+    "min_free_disk_gib": 5.0,
+    "event_log": true
+  },
+  "output_root": "stability_aware_extension/results/regional_metrics_sensitivity"
+}

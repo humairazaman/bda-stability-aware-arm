@@ -1,0 +1,52 @@
+{
+  "config_id": "spatial-temporal-stability-v1",
+  "source_id": "c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45",
+  "step11_artifact_id": "source-c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45__paper-independent-identity-categories-v1-0dab0e14-e35791df-79e4fe83",
+  "primary_methods_group": "four_method_selected_rule_ids",
+  "folds": {
+    "holdout_bangkok": "BANGKOK",
+    "holdout_chonburi": "CHONBURI",
+    "holdout_nakhon_ratchasima": "NAKHON_RATCHASIMA"
+  },
+  "inputs": {
+    "selection_run_id": "selection-discovery-selection-v1-c68682b184b2-cfg-8f3cbda0db-code-09bab3e1e2",
+    "selection_root": "stability_aware_extension/results/selection/selection-discovery-selection-v1-c68682b184b2-cfg-8f3cbda0db-code-09bab3e1e2",
+    "selection_manifest_sha256": "0e19e9773b0a6b749deaede93a66da38af9c7aa1ef40f75706c6525543282982",
+    "selection_lock_sha256": "f6462714537cd05fa8a50c2aa3d199a052fb5ce85901fceb9dac7dbb99734abb",
+    "regional_metrics_run_id": "regional-metrics-regional-metrics-v1-c68682b184b2-cfg-857ae9f60c-code-071fb0ade5",
+    "regional_metrics_root": "stability_aware_extension/results/regional_metrics/regional-metrics-regional-metrics-v1-c68682b184b2-cfg-857ae9f60c-code-071fb0ade5",
+    "regional_metrics_manifest_sha256": "09f33712614f8de262ab75aa6b7dcf5909ae19ca977fca9966d45cb5d151ca8a",
+    "historical_evaluation_run_id": "evaluation-locked-holdout-evaluation-v1-c68682b184b2-cfg-52402b3dc3-code-eae0eda74e",
+    "historical_evaluation_root": "stability_aware_extension/results/evaluation/evaluation-locked-holdout-evaluation-v1-c68682b184b2-cfg-52402b3dc3-code-eae0eda74e",
+    "historical_evaluation_manifest_sha256": "28778edf6d2ce550cf1778f9fb7f7b7efc44987a80007efe93ac42417f4cd48e",
+    "temporal_2025_run_id": "temporal-2025-v1-b163fa91170f-cfg-c657ad93ba-code-82862e59f4",
+    "temporal_2025_root": "stability_aware_extension/results/temporal/2025/temporal-2025-v1-b163fa91170f-cfg-c657ad93ba-code-82862e59f4",
+    "temporal_2025_manifest_sha256": "08e7f361663990715c2a839159ce296f6f64f1bed92445de7bb7841a905f1cb9",
+    "temporal_2026_run_id": "temporal-2026-v1-42cdd12055c5-cfg-f2072e01b0-code-0a26112d02",
+    "temporal_2026_root": "stability_aware_extension/results/temporal/2026/temporal-2026-v1-42cdd12055c5-cfg-f2072e01b0-code-0a26112d02",
+    "temporal_2026_manifest_sha256": "46fdd445988e20262f1966bbcacfe647c5831d5315f631aa239960021e1d0db7"
+  },
+  "spatial_policy": {
+    "confidence_range_max_inclusive": 0.1,
+    "min_antecedent_count_per_region": 20,
+    "min_joint_count_per_region": 5,
+    "min_support_numerator": 2,
+    "min_support_denominator": 1000,
+    "require_lift_greater_than_one_in_every_region": true,
+    "regions_required": 3
+  },
+  "temporal_policy": {
+    "required_common_window": "2025-01-01 through 2025-10-31 by occurrence date",
+    "reuse_existing_2025_and_2026_scoring_only": true,
+    "rerun_2025_or_2026_scoring": false,
+    "mismatch_action": "INSUFFICIENT_EVIDENCE; do not assign a temporal stable/unstable state or quadrant",
+    "2025_coverage": "FULL_YEAR_2025",
+    "2026_coverage": "PARTIAL_YTD_JAN_OCT_2026"
+  },
+  "output_root": "stability_aware_extension/results/temporal/spatial_temporal",
+  "resource_gates": {
+    "min_available_memory_gib": 2.0,
+    "min_free_disk_gib": 1.0,
+    "engine": "Python standard-library artifact joins; no Spark job"
+  }
+}

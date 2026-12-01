@@ -1,0 +1,158 @@
+{
+  "config_id": "temporal-prospective-2026-v1",
+  "source_intake_manifest": "artifacts/manifests/temporal_sources_2025_2026_v1.json",
+  "source_filename": "accident2026.csv",
+  "expected_source_sha256": "42cdd12055c5a1f26b965ec5dda3bf0d43684ecd1a21c3e976836d9a1a89d232",
+  "expected_size_bytes": 10098288,
+  "historical_source_id": "c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45",
+  "historical_manifest_sha256": "f6287089779b23b73a8962ba3e7e7afeb76a67911eeec13c73566ae488ac72a4",
+  "step11_artifact_id": "source-c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45__paper-independent-identity-categories-v1-0dab0e14-e35791df-79e4fe83",
+  "selection_run_id": "selection-discovery-selection-v1-c68682b184b2-cfg-8f3cbda0db-code-09bab3e1e2",
+  "selection_lock_sha256": "f6462714537cd05fa8a50c2aa3d199a052fb5ce85901fceb9dac7dbb99734abb",
+  "historical_evaluation_run_id": "evaluation-locked-holdout-evaluation-v1-c68682b184b2-cfg-52402b3dc3-code-eae0eda74e",
+  "temporal_2025_run_id": "temporal-2025-v1-b163fa91170f-cfg-c657ad93ba-code-82862e59f4",
+  "temporal_2025_manifest_sha256": "08e7f361663990715c2a839159ce296f6f64f1bed92445de7bb7841a905f1cb9",
+  "source_schema": {
+    "expected_header_count": 38,
+    "expected_headers": [
+      "ปีที่เกิดเหตุ",
+      "วันที่เกิดเหตุ",
+      "เวลา",
+      "วันที่รายงาน",
+      "เวลาที่รายงาน",
+      "หน่วยงาน",
+      "สายทางหน่วยงาน",
+      "รหัสสายทาง",
+      "สายทาง",
+      "ก.ม.",
+      "จังหวัด",
+      "รถคันที่1",
+      "บริเวณที่เกิดเหตุ/ลักษณะทาง",
+      "บริเวณที่เกิดเหตุอื่น",
+      "มูลเหตุสันนิษฐาน",
+      "ลักษณะการเกิดอุบัติเหตุ",
+      "สภาพอากาศ",
+      "LATITUDE",
+      "LONGITUDE",
+      "จำนวนรถที่เกิดเหตุ(รวมคันที่1)",
+      "จำนวนที่เกิดเหตุทั้งหมด(รวมคนเดินเท้า)",
+      "รถจักรยานยนต์",
+      "รถสามล้อเครื่อง",
+      "รถยนต์นั่งส่วนบุคคล/รถยนต์นั่งสาธารณะ",
+      "รถตู้",
+      "รถปิคอัพโดยสาร",
+      "รถโดยสารมากกว่า4ล้อ",
+      "รถปิคอัพบรรทุก4ล้อ",
+      "รถบรรทุก6ล้อ",
+      "รถบรรทุกมากกว่า6ล้อไม่เกิน10ล้อ",
+      "รถบรรทุกมากกว่า10ล้อ(รถพ่วง)",
+      "รถอีแต๋น",
+      "อื่นๆ",
+      "คนเดินเท้า",
+      "จำนวนผู้เสียชีวิต",
+      "จำนวนผู้บาดเจ็บสาหัส",
+      "จำนวนผู้บาดเจ็บเล็กน้อย",
+      "รวมจำนวนผู้บาดเจ็บ"
+    ],
+    "year_column": "ปีที่เกิดเหตุ",
+    "date_column": "วันที่เกิดเหตุ",
+    "date_format": "%d/%m/%Y",
+    "time_column": "เวลา",
+    "province_column": "จังหวัด",
+    "event_id_column": null,
+    "fatality_column": "จำนวนผู้เสียชีวิต",
+    "serious_injury_column": "จำนวนผู้บาดเจ็บสาหัส",
+    "minor_injury_column": "จำนวนผู้บาดเจ็บเล็กน้อย",
+    "road_column": "สายทางหน่วยงาน",
+    "vehicle_column": "รถคันที่1",
+    "location_column": "บริเวณที่เกิดเหตุ/ลักษณะทาง",
+    "secondary_location_column": "บริเวณที่เกิดเหตุอื่น",
+    "collision_column": "ลักษณะการเกิดอุบัติเหตุ",
+    "cause_column": "มูลเหตุสันนิษฐาน",
+    "weather_column": "สภาพอากาศ"
+  },
+  "province_aliases": {
+    "กรุงเทพมหานคร": "BANGKOK",
+    "ชลบุรี": "CHONBURI",
+    "นครราชสีมา": "NAKHON_RATCHASIMA"
+  },
+  "coverage": {
+    "label": "PARTIAL_YTD_JAN_OCT_2026",
+    "minimum_date": "2026-01-01",
+    "maximum_date": "2026-10-31",
+    "expected_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "acquisition_date": "UNKNOWN",
+    "source_cutoff_date": "UNKNOWN",
+    "prospective_status": "NOT_VERIFIABLE_FROM_FILE_METADATA"
+  },
+  "expected_pre_scoring_counts": {
+    "raw_rows": 18448,
+    "eligible_total": 3854,
+    "eligible_by_region": {
+      "BANGKOK": 1915,
+      "CHONBURI": 1078,
+      "NAKHON_RATCHASIMA": 861
+    },
+    "raw_target_rows_by_region": {
+      "BANGKOK": 2228,
+      "CHONBURI": 1080,
+      "NAKHON_RATCHASIMA": 861
+    },
+    "severity_by_region": {
+      "BANGKOK": {
+        "FATAL": 42,
+        "MAJOR": 41,
+        "MINOR": 1832
+      },
+      "CHONBURI": {
+        "FATAL": 45,
+        "MAJOR": 30,
+        "MINOR": 1003
+      },
+      "NAKHON_RATCHASIMA": {
+        "FATAL": 64,
+        "MAJOR": 47,
+        "MINOR": 750
+      }
+    },
+    "excluded_reason_counts": {
+      "missing_required_vehicle": 315
+    }
+  },
+  "event_identity": {
+    "status": "UNAVAILABLE_NO_ACC_CODE",
+    "policy": "Do not infer event identity or claim historical event overlap was tested; preserve deterministic source-row provenance and do not deduplicate."
+  },
+  "metrics": {
+    "min_antecedent_count": 20,
+    "min_joint_count": 5,
+    "min_support_numerator": 2,
+    "min_support_denominator": 1000,
+    "require_lift_greater_than_one": true
+  },
+  "execution": {
+    "engine": "Python standard-library streaming CSV; bounded 3,854 eligible transaction view",
+    "concurrency": 1,
+    "min_available_memory_gib": 3.0,
+    "min_free_disk_gib": 5.0,
+    "max_candidate_transaction_pairs": 2000000
+  },
+  "historical_raw_manifest": "artifacts/manifests/raw_sources.json",
+  "category_mapping": "configs/category_mappings.yaml",
+  "temporal_2025_config": "stability_aware_extension/configs/temporal_2025_v1.json",
+  "temporal_2025_output_root": "stability_aware_extension/results/temporal/2025/temporal-2025-v1-b163fa91170f-cfg-c657ad93ba-code-82862e59f4",
+  "historical_evaluation_root": "stability_aware_extension/results/evaluation/evaluation-locked-holdout-evaluation-v1-c68682b184b2-cfg-52402b3dc3-code-eae0eda74e",
+  "selection_root": "stability_aware_extension/results/selection/selection-discovery-selection-v1-c68682b184b2-cfg-8f3cbda0db-code-09bab3e1e2",
+  "output_root": "stability_aware_extension/results/temporal/2026"
+}

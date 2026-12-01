@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="656" viewBox="0 0 1080 656">
+<rect width="100%" height="100%" fill="white"/>
+<text x="540" y="42" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700">Holdout retention by severity class</text>
+<text x="455.0" y="95" text-anchor="middle" font-family="Arial" font-size="14">FATAL</text>
+<text x="645.0" y="95" text-anchor="middle" font-family="Arial" font-size="14">MAJOR</text>
+<text x="835.0" y="95" text-anchor="middle" font-family="Arial" font-size="14">MINOR</text>
+<text x="348" y="144" text-anchor="end" font-family="Arial" font-size="12">bangkok · Stability</text>
+<rect x="360" y="120" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="455.0" y="140" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="550" y="120" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="645.0" y="140" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="740" y="120" width="186" height="30" rx="3" fill="rgb(129,228,122)" stroke="#ffffff"/>
+<text x="835.0" y="140" text-anchor="middle" font-family="Arial" font-size="13">0.84</text>
+<text x="348" y="182" text-anchor="end" font-family="Arial" font-size="12">bangkok · Pooled confidence</text>
+<rect x="360" y="158" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="455.0" y="178" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="550" y="158" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="645.0" y="178" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="740" y="158" width="186" height="30" rx="3" fill="rgb(129,228,122)" stroke="#ffffff"/>
+<text x="835.0" y="178" text-anchor="middle" font-family="Arial" font-size="13">0.84</text>
+<text x="348" y="220" text-anchor="end" font-family="Arial" font-size="12">bangkok · Pooled lift</text>
+<rect x="360" y="196" width="186" height="30" rx="3" fill="rgb(163,233,162)" stroke="#ffffff"/>
+<text x="455.0" y="216" text-anchor="middle" font-family="Arial" font-size="13">0.56</text>
+<rect x="550" y="196" width="186" height="30" rx="3" fill="rgb(190,238,193)" stroke="#ffffff"/>
+<text x="645.0" y="216" text-anchor="middle" font-family="Arial" font-size="13">0.33</text>
+<rect x="740" y="196" width="186" height="30" rx="3" fill="rgb(110,225,100)" stroke="#ffffff"/>
+<text x="835.0" y="216" text-anchor="middle" font-family="Arial" font-size="13">1.00</text>
+<text x="348" y="258" text-anchor="end" font-family="Arial" font-size="12">bangkok · Confidence filter / support</text>
+<rect x="360" y="234" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="455.0" y="254" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="550" y="234" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="645.0" y="254" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="740" y="234" width="186" height="30" rx="3" fill="rgb(158,233,156)" stroke="#ffffff"/>
+<text x="835.0" y="254" text-anchor="middle" font-family="Arial" font-size="13">0.60</text>
+<text x="348" y="296" text-anchor="end" font-family="Arial" font-size="12">chonburi · Stability</text>
+<rect x="360" y="272" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="455.0" y="292" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="550" y="272" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="645.0" y="292" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="740" y="272" width="186" height="30" rx="3" fill="rgb(158,233,156)" stroke="#ffffff"/>
+<text x="835.0" y="292" text-anchor="middle" font-family="Arial" font-size="13">0.60</text>
+<text x="348" y="334" text-anchor="end" font-family="Arial" font-size="12">chonburi · Pooled confidence</text>
+<rect x="360" y="310" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="455.0" y="330" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="550" y="310" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="645.0" y="330" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="740" y="310" width="186" height="30" rx="3" fill="rgb(158,233,156)" stroke="#ffffff"/>
+<text x="835.0" y="330" text-anchor="middle" font-family="Arial" font-size="13">0.60</text>
+<text x="348" y="372" text-anchor="end" font-family="Arial" font-size="12">chonburi · Pooled lift</text>
+<rect x="360" y="348" width="186" height="30" rx="3" fill="rgb(110,225,100)" stroke="#ffffff"/>
+<text x="455.0" y="368" text-anchor="middle" font-family="Arial" font-size="13">1.00</text>
+<rect x="550" y="348" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="645.0" y="368" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="740" y="348" width="186" height="30" rx="3" fill="rgb(148,231,144)" stroke="#ffffff"/>
+<text x="835.0" y="368" text-anchor="middle" font-family="Arial" font-size="13">0.68</text>
+<text x="348" y="410" text-anchor="end" font-family="Arial" font-size="12">chonburi · Confidence filter / support</text>
+<rect x="360" y="386" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="455.0" y="406" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="550" y="386" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="645.0" y="406" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="740" y="386" width="186" height="30" rx="3" fill="rgb(110,225,100)" stroke="#ffffff"/>
+<text x="835.0" y="406" text-anchor="middle" font-family="Arial" font-size="13">1.00</text>
+<text x="348" y="448" text-anchor="end" font-family="Arial" font-size="12">nakhon_ratchasima · Stability</text>
+<rect x="360" y="424" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="455.0" y="444" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="550" y="424" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="645.0" y="444" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="740" y="424" width="186" height="30" rx="3" fill="rgb(153,232,150)" stroke="#ffffff"/>
+<text x="835.0" y="444" text-anchor="middle" font-family="Arial" font-size="13">0.64</text>
+<text x="348" y="486" text-anchor="end" font-family="Arial" font-size="12">nakhon_ratchasima · Pooled confidence</text>
+<rect x="360" y="462" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="455.0" y="482" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="550" y="462" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="645.0" y="482" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="740" y="462" width="186" height="30" rx="3" fill="rgb(158,233,156)" stroke="#ffffff"/>
+<text x="835.0" y="482" text-anchor="middle" font-family="Arial" font-size="13">0.60</text>
+<text x="348" y="524" text-anchor="end" font-family="Arial" font-size="12">nakhon_ratchasima · Pooled lift</text>
+<rect x="360" y="500" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="455.0" y="520" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="550" y="500" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="645.0" y="520" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="740" y="500" width="186" height="30" rx="3" fill="rgb(158,233,156)" stroke="#ffffff"/>
+<text x="835.0" y="520" text-anchor="middle" font-family="Arial" font-size="13">0.60</text>
+<text x="348" y="562" text-anchor="end" font-family="Arial" font-size="12">nakhon_ratchasima · Confidence filter / support</text>
+<rect x="360" y="538" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="455.0" y="558" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="550" y="538" width="186" height="30" rx="3" fill="#e2e8f0" stroke="#ffffff"/>
+<text x="645.0" y="558" text-anchor="middle" font-family="Arial" font-size="13">NA</text>
+<rect x="740" y="538" width="186" height="30" rx="3" fill="rgb(143,230,139)" stroke="#ffffff"/>
+<text x="835.0" y="558" text-anchor="middle" font-family="Arial" font-size="13">0.72</text>
+</svg>

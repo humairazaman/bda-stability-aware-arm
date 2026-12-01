@@ -1,0 +1,13 @@
+{
+  "config_id": "bounded-repeatability-v1",
+  "fp_growth_config": "stability_aware_extension/configs/fp_growth_v1.json",
+  "reference_run_id": "spark-fpgrowth-spark-fp-growth-v1-c68682b184b2-cfg-d4e05e6e69-code-5ac3e4c045-all-folds-s0p010000",
+  "fold_id": "holdout_bangkok",
+  "min_support": 0.01,
+  "spark": {
+    "master": "local[2]",
+    "driver_memory": "2g",
+    "shuffle_partitions": 4
+  },
+  "output_root": "stability_aware_extension/results/repeatability"
+}

@@ -1,0 +1,602 @@
+{
+  "campaign_id": "registered-sensitivities-v1",
+  "comparison_policy": {
+    "holdout_status_caveat": "Main holdout outcomes were opened before these newly authorized secondary sensitivity runs; do not characterize new selections as an untouched confirmatory evaluation.",
+    "never_overwrite_existing_run_directories": true,
+    "one_factor_at_a_time": true,
+    "preserve_locked_main_outputs": true,
+    "three_fold_inference": "PROHIBITED; report descriptive fold-level values only",
+    "weighted_mean_definition": "sum(region_discovery_n * region_confidence) / sum(region_discovery_n), minus lambda times the discovery confidence range"
+  },
+  "completed_variant_summary": {
+    "main_reference": "VERIFIED",
+    "min_support_0p005": "SELECTION_AND_HOLDOUT_EVALUATION_VERIFIED",
+    "min_support_0p02": "SELECTION_AND_HOLDOUT_EVALUATION_VERIFIED",
+    "K_50": "SELECTION_AND_HOLDOUT_EVALUATION_VERIFIED",
+    "lambda_0": "SELECTION_AND_HOLDOUT_EVALUATION_VERIFIED",
+    "lambda_1": "SELECTION_AND_HOLDOUT_EVALUATION_VERIFIED",
+    "stronger_evidence_floor": "SELECTION_AND_HOLDOUT_EVALUATION_VERIFIED",
+    "discovery_size_weighted_mean": "SELECTION_AND_HOLDOUT_EVALUATION_VERIFIED"
+  },
+  "final_comparison": {
+    "run_id": "sensitivity-campaign-v1-c68682b184b2-inputs-d83adab938-code-cf12185cb7",
+    "output_dir": "stability_aware_extension/results/sensitivity/registered-sensitivities-v1/sensitivity-campaign-v1-c68682b184b2-inputs-d83adab938-code-cf12185cb7",
+    "manifest_sha256": "c1d67b6ab69a2a822268066cbb1c7384898e2ed17a501be47e285342837952b2",
+    "status": "PASS",
+    "inference": "NOT_RUN",
+    "manifest_output_count": 17,
+    "tables": [
+      "retention_by_fold_method.csv",
+      "mean_retention_by_variant_method.csv",
+      "mining_threshold_counts.csv",
+      "weighted_vs_main_selection_overlap.csv",
+      "verified_run_inventory.csv"
+    ],
+    "figures": [
+      "retention_by_variant_method",
+      "lambda_stability_retention",
+      "support_threshold_candidate_counts",
+      "evidence_floor_retention",
+      "weighted_mean_retention"
+    ],
+    "all_png_svg_pairs_verified": true
+  },
+  "first_manual_command": "PYTHONPATH=stability_aware_extension/src .venv/bin/python -m stability_aware_extension.spark_mining --all-folds --min-support 0.02",
+  "main_reference": {
+    "comparison_run_id": "comparison-locked-results-comparison-v1-c68682b184b2-cfg-f6b265da4a-code-917c61e3b8",
+    "evaluation_run_id": "evaluation-locked-holdout-evaluation-v1-c68682b184b2-cfg-52402b3dc3-code-eae0eda74e",
+    "mining_run_id": "spark-fpgrowth-spark-fp-growth-v1-c68682b184b2-cfg-d4e05e6e69-code-5ac3e4c045-all-folds-s0p010000",
+    "regional_metrics_run_id": "regional-metrics-regional-metrics-v1-c68682b184b2-cfg-857ae9f60c-code-071fb0ade5",
+    "selection_run_id": "selection-discovery-selection-v1-c68682b184b2-cfg-8f3cbda0db-code-09bab3e1e2"
+  },
+  "next_operation": {
+    "id": "extension_final_owner_review",
+    "status": "READY_FOR_FINAL_HANDOFF",
+    "note": "Sensitivity campaign complete; no additional registered research sensitivity remains."
+  },
+  "planned_outputs": {
+    "figure_root": "stability_aware_extension/figures/registered-sensitivities-v1/",
+    "report_path": "stability_aware_extension/docs/results/REGISTERED_SENSITIVITY_REPORT_v1.md",
+    "sensitivity_root": "stability_aware_extension/results/sensitivity/registered-sensitivities-v1/",
+    "table_root": "stability_aware_extension/results/sensitivity/registered-sensitivities-v1/tables/"
+  },
+  "registered_variants": [
+    {
+      "elapsed_seconds": 90.005,
+      "evaluation_config": "stability_aware_extension/configs/evaluation_sensitivity_0p005_v1.json",
+      "evaluation_output_fingerprints_verified": 6,
+      "evaluation_run_id": "evaluation-locked-holdout-evaluation-sensitivity-0p005-v1-c68682b184b2-cfg-0ee1ea5edb-code-eae0eda74e",
+      "evaluation_status": "PASS",
+      "evaluation_summary_rows": 21,
+      "fold_counts": {
+        "holdout_bangkok": {
+          "discovery_rows": 5544,
+          "itemsets": 14257,
+          "severity_rule_candidates": 2541
+        },
+        "holdout_chonburi": {
+          "discovery_rows": 7516,
+          "itemsets": 14026,
+          "severity_rule_candidates": 2385
+        },
+        "holdout_nakhon_ratchasima": {
+          "discovery_rows": 8252,
+          "itemsets": 14286,
+          "severity_rule_candidates": 2270
+        }
+      },
+      "four_method_retention": {
+        "holdout_bangkok": {
+          "confidence_filter_support": "15/25",
+          "pooled_confidence": "18/25",
+          "pooled_lift": "20/25",
+          "stability": "20/25"
+        },
+        "holdout_chonburi": {
+          "confidence_filter_support": "25/25",
+          "pooled_confidence": "17/25",
+          "pooled_lift": "20/25",
+          "stability": "17/25"
+        },
+        "holdout_nakhon_ratchasima": {
+          "confidence_filter_support": "18/25",
+          "pooled_confidence": "14/25",
+          "pooled_lift": "21/25",
+          "stability": "14/25"
+        }
+      },
+      "free_disk_gib_before_spark": 947.189,
+      "id": "min_support_0p005",
+      "mem_available_gib_before_spark": 3.658,
+      "mining_run_id": "spark-fpgrowth-spark-fp-growth-v1-c68682b184b2-cfg-d4e05e6e69-code-5ac3e4c045-all-folds-s0p005000",
+      "operation": "new FP-Growth candidate universe at minSupport=0.005",
+      "output_fingerprints_verified": 60,
+      "peak_process_rss": "NOT_MEASURED",
+      "regional_metrics_config": "stability_aware_extension/configs/regional_metrics_sensitivity_0p005_v1.json",
+      "regional_metrics_elapsed_seconds": 347.943,
+      "regional_metrics_free_disk_gib_before_spark": 947.208,
+      "regional_metrics_mem_available_gib_before_spark": 3.681,
+      "regional_metrics_output_fingerprints_verified": 5,
+      "regional_metrics_peak_process_rss": "NOT_MEASURED",
+      "regional_metrics_rows": 14392,
+      "regional_metrics_run_id": "regional-metrics-regional-metrics-sensitivity-0p005-v1-c68682b184b2-cfg-06aedc7e60-code-95f260c2fa",
+      "regional_metrics_status": "PASS",
+      "selected_count_per_method_fold": 25,
+      "selection_audit_rows": 7196,
+      "selection_candidate_pool_sizes": {
+        "holdout_bangkok": {
+          "confidence_filter_support_pool": 739,
+          "ranker_pool": 853
+        },
+        "holdout_chonburi": {
+          "confidence_filter_support_pool": 662,
+          "ranker_pool": 693
+        },
+        "holdout_nakhon_ratchasima": {
+          "confidence_filter_support_pool": 831,
+          "ranker_pool": 846
+        }
+      },
+      "selection_config": "stability_aware_extension/configs/selection_sensitivity_0p005_v1.json",
+      "selection_lock_holdout_evaluation_performed": false,
+      "selection_output_fingerprints_verified": 3,
+      "selection_run_id": "selection-discovery-selection-sensitivity-0p005-v1-c68682b184b2-cfg-135a299030-code-09bab3e1e2",
+      "selection_status": "PASS",
+      "selection_summary_rows": 12,
+      "severity_summary_rows": 63,
+      "status": "EVALUATION_PASS",
+      "unique_selected_rule_metrics_rows": 215
+    },
+    {
+      "elapsed_seconds": 232.667,
+      "evaluation_config": "stability_aware_extension/configs/evaluation_sensitivity_0p02_v1.json",
+      "evaluation_output_fingerprints_verified": 6,
+      "evaluation_rows": 21,
+      "evaluation_run_id": "evaluation-locked-holdout-evaluation-sensitivity-0p02-v1-c68682b184b2-cfg-0853460c99-code-eae0eda74e",
+      "evaluation_status": "PASS",
+      "evaluation_summary_rows": 21,
+      "fold_counts": {
+        "holdout_bangkok": {
+          "discovery_rows": 5544,
+          "itemsets": 3381,
+          "severity_rule_candidates": 841
+        },
+        "holdout_chonburi": {
+          "discovery_rows": 7516,
+          "itemsets": 3329,
+          "severity_rule_candidates": 814
+        },
+        "holdout_nakhon_ratchasima": {
+          "discovery_rows": 8252,
+          "itemsets": 3488,
+          "severity_rule_candidates": 801
+        }
+      },
+      "four_method_retention": {
+        "holdout_bangkok": {
+          "confidence_filter_support": "15/25",
+          "pooled_confidence": "24/25",
+          "pooled_lift": "20/25",
+          "stability": "24/25"
+        },
+        "holdout_chonburi": {
+          "confidence_filter_support": "25/25",
+          "pooled_confidence": "24/25",
+          "pooled_lift": "24/25",
+          "stability": "25/25"
+        },
+        "holdout_nakhon_ratchasima": {
+          "confidence_filter_support": "18/25",
+          "pooled_confidence": "19/25",
+          "pooled_lift": "19/25",
+          "stability": "22/25"
+        }
+      },
+      "id": "min_support_0p02",
+      "mem_available_gib_before_spark": 3.307,
+      "mining_run_id": "spark-fpgrowth-spark-fp-growth-v1-c68682b184b2-cfg-d4e05e6e69-code-5ac3e4c045-all-folds-s0p020000",
+      "operation": "new FP-Growth candidate universe at minSupport=0.02",
+      "peak_process_rss": "NOT_MEASURED",
+      "regional_metrics_output_fingerprints_verified": 5,
+      "regional_metrics_rows": 4912,
+      "regional_metrics_run_id": "regional-metrics-regional-metrics-sensitivity-0p02-v1-c68682b184b2-cfg-5a776cb643-code-95f260c2fa",
+      "regional_metrics_status": "PASS",
+      "repeat_invocation": "FAILED_SAFELY_OUTPUT_DIRECTORY_ALREADY_EXISTS",
+      "selected_count_per_method_fold": 25,
+      "selection_audit_rows": 2456,
+      "selection_candidate_audit_rows": 2456,
+      "selection_config": "stability_aware_extension/configs/selection_sensitivity_0p02_v1.json",
+      "selection_lock_holdout_evaluation_performed": false,
+      "selection_output_fingerprints_verified": 3,
+      "selection_run_id": "selection-discovery-selection-sensitivity-0p02-v1-c68682b184b2-cfg-c1c29a2899-code-09bab3e1e2",
+      "selection_status": "PASS",
+      "selection_summary_rows": 12,
+      "severity_evaluation_rows": 63,
+      "severity_summary_rows": 63,
+      "status": "EVALUATION_PASS",
+      "unique_selected_rule_metrics_rows": 171
+    },
+    {
+      "candidate_pool_sizes": {
+        "holdout_bangkok": {
+          "confidence_filter_support_pool": 642,
+          "ranker_pool": 675
+        },
+        "holdout_chonburi": {
+          "confidence_filter_support_pool": 520,
+          "ranker_pool": 525
+        },
+        "holdout_nakhon_ratchasima": {
+          "confidence_filter_support_pool": 637,
+          "ranker_pool": 639
+        }
+      },
+      "elapsed_seconds": 53.497,
+      "evaluation_config": "stability_aware_extension/configs/evaluation_sensitivity_k50_v1.json",
+      "evaluation_output_fingerprints_verified": 6,
+      "evaluation_run_id": "evaluation-locked-holdout-evaluation-sensitivity-k50-v1-c68682b184b2-cfg-83b87171ae-code-eae0eda74e",
+      "evaluation_status": "PASS",
+      "evaluation_summary_rows": 21,
+      "four_method_retention": {
+        "holdout_bangkok": {
+          "confidence_filter_support": "39/50",
+          "pooled_confidence": "38/50",
+          "pooled_lift": "33/50",
+          "stability": "41/50"
+        },
+        "holdout_chonburi": {
+          "confidence_filter_support": "47/50",
+          "pooled_confidence": "39/50",
+          "pooled_lift": "39/50",
+          "stability": "40/50"
+        },
+        "holdout_nakhon_ratchasima": {
+          "confidence_filter_support": "36/50",
+          "pooled_confidence": "33/50",
+          "pooled_lift": "33/50",
+          "stability": "36/50"
+        }
+      },
+      "free_disk_gib_before_spark": 948.063,
+      "id": "budget_k50",
+      "k_eff_per_method_fold": 50,
+      "mem_available_gib_before_spark": 3.75,
+      "operation": "selection and locked evaluation at K=50 on the main candidate universe",
+      "peak_process_rss": "NOT_MEASURED",
+      "selected_count_per_method_fold": 50,
+      "selection_audit_rows": 4138,
+      "selection_config": "stability_aware_extension/configs/selection_sensitivity_k50_v1.json",
+      "selection_lock_holdout_evaluation_performed": false,
+      "selection_output_fingerprints_verified": 3,
+      "selection_run_id": "selection-discovery-selection-sensitivity-k50-v1-c68682b184b2-cfg-005cdedd92-code-09bab3e1e2",
+      "selection_summary_rows": 12,
+      "severity_summary_rows": 63,
+      "status": "EVALUATION_PASS",
+      "unique_selected_rule_metrics_rows": 357
+    },
+    {
+      "comparison_with_lambda0p5": {
+        "candidate_pools_unchanged": true,
+        "pooled_confidence_pooled_lift_and_confidence_filter_support_selection_ids_unchanged": true,
+        "stability_top25_set_overlap": {
+          "holdout_bangkok": "21/25",
+          "holdout_chonburi": "21/25",
+          "holdout_nakhon_ratchasima": "20/25"
+        }
+      },
+      "comparison_with_main_lambda0p5": {
+        "other_methods_retention_unchanged": true,
+        "stability_retention_delta_count": {
+          "holdout_bangkok": -1,
+          "holdout_chonburi": 0,
+          "holdout_nakhon_ratchasima": -1
+        }
+      },
+      "elapsed_seconds": 36.53,
+      "evaluation_config": "stability_aware_extension/configs/evaluation_sensitivity_lambda0_v1.json",
+      "evaluation_output_fingerprints_verified": 6,
+      "evaluation_run_id": "evaluation-locked-holdout-evaluation-sensitivity-lambda0-v1-c68682b184b2-cfg-eaad3c3a0d-code-eae0eda74e",
+      "evaluation_status": "PASS",
+      "evaluation_summary_rows": 21,
+      "four_method_retention": {
+        "holdout_bangkok": {
+          "confidence_filter_support": "15/25",
+          "pooled_confidence": "21/25",
+          "pooled_lift": "13/25",
+          "stability": "20/25"
+        },
+        "holdout_chonburi": {
+          "confidence_filter_support": "25/25",
+          "pooled_confidence": "15/25",
+          "pooled_lift": "18/25",
+          "stability": "15/25"
+        },
+        "holdout_nakhon_ratchasima": {
+          "confidence_filter_support": "18/25",
+          "pooled_confidence": "15/25",
+          "pooled_lift": "15/25",
+          "stability": "15/25"
+        }
+      },
+      "free_disk_gib_before_spark": 948.132,
+      "holdout_evaluation_performed": false,
+      "id": "lambda_0",
+      "k_eff_per_method_fold": 25,
+      "main_lambda0p5_retention_differences": {
+        "other_methods": "UNCHANGED",
+        "stability": {
+          "holdout_bangkok": -1,
+          "holdout_chonburi": 0,
+          "holdout_nakhon_ratchasima": -1
+        }
+      },
+      "main_selection_lock_sha256": "f6462714537cd05fa8a50c2aa3d199a052fb5ce85901fceb9dac7dbb99734abb",
+      "mem_available_gib_before_spark": 3.923,
+      "operation": "selection and locked evaluation with stability penalty lambda=0",
+      "peak_process_rss": "NOT_MEASURED",
+      "selection_audit_rows": 4138,
+      "selection_config": "stability_aware_extension/configs/selection_sensitivity_lambda0_v1.json",
+      "selection_lock_linkage_verified": true,
+      "selection_lock_sha256": "5e25bc800d3f91227e7bc3c9a4e2e6608c792b4e9c43ab8a493c3b390ab4d603",
+      "selection_output_fingerprints_verified": 3,
+      "selection_run_id": "selection-discovery-selection-sensitivity-lambda0-v1-c68682b184b2-cfg-d259d64247-code-09bab3e1e2",
+      "selection_summary_rows": 12,
+      "severity_summary_rows": 63,
+      "status": "EVALUATION_PASS",
+      "unique_selected_rule_metrics_rows": 193
+    },
+    {
+      "candidate_pools_match_lambda0p5": true,
+      "elapsed_seconds": 33.438,
+      "evaluation_config": "stability_aware_extension/configs/evaluation_sensitivity_lambda1_v1.json",
+      "evaluation_output_fingerprints_verified": 6,
+      "evaluation_run_id": "evaluation-locked-holdout-evaluation-sensitivity-lambda1-v1-c68682b184b2-cfg-d4dbb0462c-code-eae0eda74e",
+      "evaluation_status": "PASS",
+      "evaluation_summary_rows": 21,
+      "four_method_retention": {
+        "holdout_bangkok": {
+          "confidence_filter_support": "15/25",
+          "pooled_confidence": "21/25",
+          "pooled_lift": "13/25",
+          "stability": "21/25"
+        },
+        "holdout_chonburi": {
+          "confidence_filter_support": "25/25",
+          "pooled_confidence": "15/25",
+          "pooled_lift": "18/25",
+          "stability": "17/25"
+        },
+        "holdout_nakhon_ratchasima": {
+          "confidence_filter_support": "18/25",
+          "pooled_confidence": "15/25",
+          "pooled_lift": "15/25",
+          "stability": "17/25"
+        }
+      },
+      "free_disk_gib_before_spark": 948.125,
+      "id": "lambda_1",
+      "k_eff_per_method_fold": 25,
+      "mem_available_gib_before_spark": 3.94,
+      "operation": "selection and locked evaluation with stability penalty lambda=1",
+      "other_method_retention_unchanged": true,
+      "other_method_rule_sets_unchanged_across_lambdas": true,
+      "peak_process_rss": "NOT_MEASURED",
+      "selected_count_per_method_fold": 25,
+      "selection_audit_rows": 4138,
+      "selection_config": "stability_aware_extension/configs/selection_sensitivity_lambda1_v1.json",
+      "selection_lock_linkage_verified": true,
+      "selection_lock_sha256": "b3cfc57fe365e8e21f29072527bc512f58929c6c1e5452364289126c4a017baa",
+      "selection_output_fingerprints_verified": 3,
+      "selection_run_id": "selection-discovery-selection-sensitivity-lambda1-v1-c68682b184b2-cfg-348aabba53-code-09bab3e1e2",
+      "selection_summary_rows": 12,
+      "severity_summary_rows": 63,
+      "stability_retention_delta_vs_lambda0": {
+        "holdout_bangkok": 1,
+        "holdout_chonburi": 2,
+        "holdout_nakhon_ratchasima": 2
+      },
+      "stability_retention_delta_vs_lambda0p5": {
+        "holdout_bangkok": 0,
+        "holdout_chonburi": 2,
+        "holdout_nakhon_ratchasima": 1
+      },
+      "stability_selected_set_overlap_vs_lambda0": {
+        "holdout_bangkok": "16/25",
+        "holdout_chonburi": "17/25",
+        "holdout_nakhon_ratchasima": "19/25"
+      },
+      "stability_selected_set_overlap_vs_lambda0p5": {
+        "holdout_bangkok": "20/25",
+        "holdout_chonburi": "20/25",
+        "holdout_nakhon_ratchasima": "24/25"
+      },
+      "status": "EVALUATION_PASS",
+      "unique_selected_rule_metrics_rows": 196
+    },
+    {
+      "elapsed_seconds": 34.559,
+      "eligible_candidate_pool_sizes": {
+        "holdout_bangkok": {
+          "confidence_filter_support_pool": 447,
+          "ranker_pool": 480
+        },
+        "holdout_chonburi": {
+          "confidence_filter_support_pool": 361,
+          "ranker_pool": 366
+        },
+        "holdout_nakhon_ratchasima": {
+          "confidence_filter_support_pool": 547,
+          "ranker_pool": 549
+        }
+      },
+      "evaluation_config": "stability_aware_extension/configs/evaluation_sensitivity_stronger_floor_v1.json",
+      "evaluation_output_fingerprints_verified": 6,
+      "evaluation_run_id": "evaluation-locked-holdout-evaluation-sensitivity-stronger-floor-v1-c68682b184b2-cfg-adc3f2893a-code-eae0eda74e",
+      "evaluation_status": "PASS",
+      "evaluation_summary_rows": 21,
+      "four_method_retention": {
+        "holdout_bangkok": {
+          "confidence_filter_support": "15/25",
+          "pooled_confidence": "24/25",
+          "pooled_lift": "8/25",
+          "stability": "23/25"
+        },
+        "holdout_chonburi": {
+          "confidence_filter_support": "25/25",
+          "pooled_confidence": "22/25",
+          "pooled_lift": "22/25",
+          "stability": "22/25"
+        },
+        "holdout_nakhon_ratchasima": {
+          "confidence_filter_support": "18/25",
+          "pooled_confidence": "14/25",
+          "pooled_lift": "14/25",
+          "stability": "16/25"
+        }
+      },
+      "free_disk_gib_before_spark": 948.122,
+      "id": "stronger_evidence_floor",
+      "k_eff_per_method_fold": 25,
+      "main_floor_retention": {
+        "holdout_bangkok": {
+          "confidence_filter_support": "15/25",
+          "pooled_confidence": "21/25",
+          "pooled_lift": "13/25",
+          "stability": "21/25"
+        },
+        "holdout_chonburi": {
+          "confidence_filter_support": "25/25",
+          "pooled_confidence": "15/25",
+          "pooled_lift": "18/25",
+          "stability": "15/25"
+        },
+        "holdout_nakhon_ratchasima": {
+          "confidence_filter_support": "18/25",
+          "pooled_confidence": "15/25",
+          "pooled_lift": "15/25",
+          "stability": "16/25"
+        }
+      },
+      "mem_available_gib_before_spark": 3.898,
+      "operation": "double registered discovery evidence floor: antecedent count 40, joint count 10, support 0.004",
+      "peak_process_rss": "NOT_MEASURED",
+      "selected_count_per_method_fold": 25,
+      "selected_rule_overlap_vs_main": {
+        "holdout_bangkok": {
+          "confidence_filter_support": "25/25",
+          "pooled_confidence": "8/25",
+          "pooled_lift": "25/25",
+          "stability": "9/25"
+        },
+        "holdout_chonburi": {
+          "confidence_filter_support": "25/25",
+          "pooled_confidence": "11/25",
+          "pooled_lift": "14/25",
+          "stability": "12/25"
+        },
+        "holdout_nakhon_ratchasima": {
+          "confidence_filter_support": "25/25",
+          "pooled_confidence": "16/25",
+          "pooled_lift": "16/25",
+          "stability": "17/25"
+        }
+      },
+      "selection_audit_rows": 4138,
+      "selection_config": "stability_aware_extension/configs/selection_sensitivity_stronger_floor_v1.json",
+      "selection_lock_holdout_evaluation_performed": false,
+      "selection_lock_linkage_verified": true,
+      "selection_output_fingerprints_verified": 3,
+      "selection_run_id": "selection-discovery-selection-sensitivity-stronger-floor-v1-c68682b184b2-cfg-4cbf4f4938-code-09bab3e1e2",
+      "selection_summary_rows": 12,
+      "severity_summary_rows": 63,
+      "status": "EVALUATION_PASS",
+      "stronger_floor": {
+        "min_antecedent_count": 40,
+        "min_joint_count": 10,
+        "min_support": 0.004,
+        "require_lift_greater_than_one": true
+      },
+      "unique_selected_rule_metrics_rows": 191
+    },
+    {
+      "campaign_module": "stability_aware_extension/src/stability_aware_extension/sensitivity_campaign.py",
+      "campaign_test_file": "stability_aware_extension/tests/test_sensitivity_campaign.py",
+      "evaluation_output_fingerprints_verified": 6,
+      "evaluation_run_id": "evaluation-locked-holdout-evaluation-sensitivity-weighted-mean-v1-c68682b184b2-cfg-6cb71e306c-code-eae0eda74e",
+      "evaluation_status": "PASS",
+      "existing_completed_variants_reverified": 7,
+      "existing_min_support_mining_fold_cells_reverified": 9,
+      "existing_retention_cells_reverified": 84,
+      "existing_runs_rerun": 0,
+      "final_comparison": "PASS_OUTPUT_MANIFEST_AND_FIGURES_VERIFIED",
+      "final_comparison_run_id": "sensitivity-campaign-v1-c68682b184b2-inputs-d83adab938-code-cf12185cb7",
+      "final_owner_command": "PYTHONPATH=stability_aware_extension/src .venv/bin/python -m stability_aware_extension.sensitivity_campaign",
+      "holdout_evaluation": "PASS_OWNER_EXECUTED_AND_LOCK_LINKAGE_VERIFIED",
+      "id": "discovery_size_weighted_mean",
+      "known_issue_fixed": "Weighted inventory no longer hashes a placeholder path; it reuses the already verified shared main mining-manifest fingerprint.",
+      "module": "stability_aware_extension/src/stability_aware_extension/weighted_selection.py",
+      "operation": "weight discovery confidence by regional discovery size and retain the registered range penalty",
+      "output_root": "stability_aware_extension/results/selection_sensitivity",
+      "selection_config": "stability_aware_extension/configs/selection_sensitivity_weighted_mean_v1.json",
+      "selection_execution": "PASS_OWNER_EXECUTED_AND_MANIFEST_VERIFIED",
+      "selection_output_fingerprints_verified": 3,
+      "selection_run_id": "weighted-selection-discovery-selection-sensitivity-weighted-mean-v1-c68682b184b2-cfg-079de35f8a-code-3309a2436d",
+      "selection_status": "PASS",
+      "stability_score": "weighted discovery mean confidence - lambda * confidence range",
+      "status": "EVALUATION_PASS",
+      "test_file": "stability_aware_extension/tests/test_weighted_selection.py",
+      "unit_tests": "PASS: owner focused 7 tests; Codex full extension suite 47 passed before owner run",
+      "weighting_formula": "sum(n_region * regional_confidence) / sum(n_region)",
+      "evaluation_config": "stability_aware_extension/configs/evaluation_sensitivity_weighted_mean_v1.json",
+      "selection_lock_sha256": "fc5e8807b110a8fefe5444d02208d3469f8677d2ed6e5934cce7d96263a33693",
+      "evaluation_selection_manifest_sha256": "478bc79a1012b06b563c5046b82c0b7caed7a5e0b8de2568fda46c3c644771b0",
+      "evaluation_selection_lock_sha256": "fc5e8807b110a8fefe5444d02208d3469f8677d2ed6e5934cce7d96263a33693",
+      "selection_audit_rows": 4138,
+      "selection_summary_rows": 12,
+      "evaluation_summary_rows": 21,
+      "holdout_retention": {
+        "BANGKOK": {
+          "confidence_filter_support": "15/25",
+          "pooled_confidence": "21/25",
+          "pooled_lift": "13/25",
+          "stability": "21/25"
+        },
+        "CHONBURI": {
+          "confidence_filter_support": "25/25",
+          "pooled_confidence": "15/25",
+          "pooled_lift": "18/25",
+          "stability": "15/25"
+        },
+        "NAKHON_RATCHASIMA": {
+          "confidence_filter_support": "18/25",
+          "pooled_confidence": "15/25",
+          "pooled_lift": "15/25",
+          "stability": "17/25"
+        }
+      },
+      "selected_rule_overlap_vs_main": {
+        "holdout_bangkok": {
+          "stability": "22/25",
+          "pooled_confidence": "25/25",
+          "pooled_lift": "25/25",
+          "confidence_filter_support": "25/25"
+        },
+        "holdout_chonburi": {
+          "stability": "21/25",
+          "pooled_confidence": "25/25",
+          "pooled_lift": "25/25",
+          "confidence_filter_support": "25/25"
+        },
+        "holdout_nakhon_ratchasima": {
+          "stability": "22/25",
+          "pooled_confidence": "25/25",
+          "pooled_lift": "25/25",
+          "confidence_filter_support": "25/25"
+        }
+      }
+    }
+  ],
+  "source_id": "c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45",
+  "status": "SENSITIVITY_PHASE_COMPLETE_ALL_RUNS_AND_OUTPUTS_VERIFIED",
+  "step11_artifact_id": "source-c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45__paper-independent-identity-categories-v1-0dab0e14-e35791df-79e4fe83"
+}

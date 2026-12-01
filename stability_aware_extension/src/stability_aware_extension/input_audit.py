@@ -125,6 +125,8 @@ def _resolve_config(config_file: Path) -> tuple[dict[str, Any], Path]:
         raise AuditError("STEP-11 validation status is not the expected audited status")
     if step11["row_counts"]["item_array_records"] != config["expected_rows"]:
         raise AuditError("STEP-11 item-array row count differs from the configured population")
+    if step11["row_counts"]["selected_province_records"] != config["expected_categorical_rows"]:
+        raise AuditError("STEP-11 categorical row count differs from the configured selected-record population")
     if step11["outputs"]["transactions"] + "/items" != config["items_path"]:
         raise AuditError("Configured item-array path differs from the STEP-11 manifest")
     if step11["outputs"]["categorical"] + "/records" != config["categorical_path"]:
@@ -208,8 +210,8 @@ def audit_inputs(config_path: Path, output_dir: Path | None = None) -> dict[str,
         ).limit(20).collect()
         duplicate_ids = items.groupBy("source_row_id").count().where(F.col("count") != 1).limit(20).collect()
         # Explicit anti-joins test populations without collecting transaction data.
-        item_only = items.select("source_row_id").join(categorical.select("source_row_id"), "source_row_id", "left_anti").limit(1).count()
-        categorical_only = categorical.select("source_row_id").join(items.select("source_row_id"), "source_row_id", "left_anti").limit(1).count()
+        item_only = items.select("source_row_id").join(categorical.select("source_row_id"), "source_row_id", "left_anti").count()
+        categorical_only = categorical.select("source_row_id").join(items.select("source_row_id"), "source_row_id", "left_anti").count()
         duplicate_event_groups = (items.where(F.col("source_event_id").isNotNull() & (F.col("source_event_id") != ""))
                                   .groupBy("source_event_id").agg(F.count("*").alias("rows"), F.countDistinct("region").alias("regions"))
                                   .where(F.col("rows") > 1))
@@ -234,14 +236,17 @@ def audit_inputs(config_path: Path, output_dir: Path | None = None) -> dict[str,
         }
         for region in REGIONS:
             region_tokens = {region, f"REGION_{region}", f"PROVINCE_{region}"}
-            found = items.where((F.col("region") == region) & F.size(F.array_intersect("items", F.array(*[F.lit(x) for x in region_tokens]))) > 0).limit(1).count()
+            found = items.where(
+                (F.col("region") == region)
+                & (F.size(F.array_intersect("items", F.array(*[F.lit(x) for x in region_tokens]))) > 0)
+            ).limit(1).count()
             leakage["region_token_in_predictor_items"] += found
 
-        if item_count != config["expected_rows"] or categorical_count != config["expected_rows"]:
-            raise AuditError("Item/categorical row counts differ from the approved STEP-11 population")
+        if item_count != config["expected_rows"] or categorical_count != config["expected_categorical_rows"]:
+            raise AuditError("Item/categorical row counts differ from their approved STEP-11 populations")
         if by_region != config["expected_regions"]:
             raise AuditError(f"Regional counts differ from expected source records: {by_region}")
-        if bad_rows or duplicate_ids or item_only or categorical_only or leakage["cross_region_duplicate_event_id_groups"]:
+        if bad_rows or duplicate_ids or item_only or leakage["cross_region_duplicate_event_id_groups"]:
             raise AuditError("Input transaction integrity or cross-region leakage gate failed")
 
         folds = make_region_folds(by_region)
@@ -271,7 +276,8 @@ def audit_inputs(config_path: Path, output_dir: Path | None = None) -> dict[str,
             "missing_factor_counts_by_region": missing_by_region,
             "duplicate_source_row_id_examples": [row.asDict() for row in duplicate_ids],
             "bad_transaction_examples": [row.asDict() for row in bad_rows],
-            "item_categorical_row_id_parity": item_only == 0 and categorical_only == 0,
+            "item_ids_subset_of_categorical_ids": item_only == 0,
+            "categorical_rows_outside_mining_population": categorical_only,
             "duplicate_event_id_summary": duplicate_event_summary,
             "leakage_audit": leakage,
             "folds": folds,

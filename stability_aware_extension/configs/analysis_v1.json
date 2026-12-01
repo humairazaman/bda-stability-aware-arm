@@ -1,0 +1,29 @@
+{
+  "config_id": "results-analysis-v1",
+  "source_id": "c68682b184b2bc920d65434a46573a575e9584cbe0b73b1c4ed6732f5f50db45",
+  "runs": {
+    "fp_growth": {
+      "root": "stability_aware_extension/results/fp_growth/spark-fpgrowth-spark-fp-growth-v1-c68682b184b2-cfg-d4e05e6e69-code-5ac3e4c045-all-folds-s0p010000",
+      "required_outputs": ["fold_summary.csv"]
+    },
+    "regional_metrics": {
+      "root": "stability_aware_extension/results/regional_metrics/regional-metrics-regional-metrics-v1-c68682b184b2-cfg-857ae9f60c-code-071fb0ade5",
+      "required_outputs": ["regional_metrics.csv", "fold_summary.csv"]
+    },
+    "selection": {
+      "root": "stability_aware_extension/results/selection/selection-discovery-selection-v1-c68682b184b2-cfg-8f3cbda0db-code-09bab3e1e2",
+      "required_outputs": ["selection_audit.csv", "selection_summary.csv", "selection_lock.json"]
+    },
+    "evaluation": {
+      "root": "stability_aware_extension/results/evaluation/evaluation-locked-holdout-evaluation-v1-c68682b184b2-cfg-52402b3dc3-code-eae0eda74e",
+      "required_outputs": ["holdout_rule_metrics.csv", "selection_evaluation.csv", "severity_evaluation.csv"]
+    },
+    "comparison": {
+      "root": "stability_aware_extension/results/comparisons/comparison-locked-results-comparison-v1-c68682b184b2-cfg-f6b265da4a-code-917c61e3b8",
+      "required_outputs": ["method_comparison.csv", "paired_fold_contrasts.csv", "budget_prefix_sensitivity.csv", "sensitivity_readiness.csv"]
+    }
+  },
+  "output_root": "stability_aware_extension/results/analysis",
+  "figure_root": "stability_aware_extension/figures",
+  "report_root": "stability_aware_extension/docs/results"
+}
