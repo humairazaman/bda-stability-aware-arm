@@ -39,6 +39,14 @@ checkpoints/
 docs/
 reports/
 
+# Local-only tests and extension planning workspace
+/test.py
+/tests/
+/stability_aware_extension/tests/
+/stability_aware_extension/docs/
+/stability_aware_extension/EXTENSION_MASTER_PROGRESS.docx
+/stability_aware_extension/experiments/
+
 # Spark temporary files
 spark-warehouse/
 metastore_db/
