@@ -36,6 +36,8 @@ results/
 visualizations/
 logs/
 checkpoints/
+docs/
+reports/
 
 # Spark temporary files
 spark-warehouse/
